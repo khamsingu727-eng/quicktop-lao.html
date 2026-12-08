@@ -1,0 +1,2044 @@
+
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>QuickTop Lao - ເຕີມເນັດ ບັດເຕີມເງິນ ແລະ ເຕີມເກມ</title>
+
+  <!-- ===================================================================== -->
+  <!-- 1. OPEN GRAPH & TWITTER CARD META TAGS (ຮູບປົກເວັບເມື່ອສົ່ງລິ້ງ)      -->
+  <!-- ຈຸດປ່ຽນຮູບປົກເວັບໃນອະນາຄົດ: ປ່ຽນຄ່າ content="..." ໃນ og:image ແລະ   -->
+  <!-- twitter:image ດ້ານລຸ່ມນີ້ ໃຫ້ເປັນລິ້ງຮູບພາບໃໝ່ຂອງຮ້ານທ່ານໄດ້ເລີຍ      -->
+  <!-- ===================================================================== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="QuickTop Lao - ເຕີມເນັດ ບັດເຕີມເງິນ ແລະ ເຕີມເກມ" />
+  <meta property="og:description" content="ບໍລິການເຕີມເນັດຫຼັກ 5, ຫຼັກ 7, ຫຼັກ 9, ບັດເຕີມເງິນຫຼຸດ 10% ແລະ ເຕີມເກມ Free Fire, Mobile Legends, Roblox ສະດວກ ວ່ອງໄວ" />
+  <meta property="og:image" content="https://i.ibb.co/Ps9h8fzr/IMG-20261122-223652.jpg" />
+  <meta property="og:locale" content="lo_LA" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="QuickTop Lao - ເຕີມເນັດ ບັດເຕີມເງິນ ແລະ ເຕີມເກມ" />
+  <meta name="twitter:description" content="ບໍລິການເຕີມເນັດຫຼັກ 5, ຫຼັກ 7, ຫຼັກ 9, ບັດເຕີມເງິນຫຼຸດ 10% ແລະ ເຕີມເກມ Free Fire, Mobile Legends, Roblox ສະດວກ ວ່ອງໄວ" />
+  <meta name="twitter:image" content="https://i.ibb.co/Ps9h8fzr/IMG-20261122-223652.jpg" />
+
+  <!-- Google Font: Noto Sans Lao -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            lao: ['"Noto Sans Lao"', 'system-ui', '-apple-system', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Lightweight, Vivo Y05 safe CSS: no heavy backdrop-filter blur, no multi-layer animations */
+    * {
+      font-family: 'Noto Sans Lao', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #f4f5f7;
+      color: #111827;
+      overflow-x: hidden;
+      max-width: 100vw;
+    }
+
+    /* Slightly rounded square package card (border-radius: 7px) with bottom "ເລືອກຊື້" strip */
+    .pkg-card-box {
+      border-radius: 7px;
+      border: 1.5px solid #d1d5db;
+      background-color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    .pkg-card-box:active {
+      border-color: #b91c1c;
+    }
+
+    .pkg-select-bar {
+      border-top: 1px solid #fecaca;
+      background-color: #fef2f2;
+      color: #b91c1c;
+      font-weight: 800;
+      font-size: 12px;
+      text-align: center;
+      padding: 7px 8px;
+      border-bottom-left-radius: 6px;
+      border-bottom-right-radius: 6px;
+    }
+
+    .soft-box {
+      border-radius: 7px;
+    }
+  </style>
+</head>
+
+<body class="bg-[#f4f5f7] text-gray-900 min-h-screen pb-20">
+
+  <!-- ===================================================================== -->
+  <!-- TOP HEADER (ແຖບເທິງ: ຊື່ຮ້ານ QuickTop Lao + ປຸ່ມ QR + ປຸ່ມວິທີເຕີມແລະຕິດຕໍ່) -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-30 bg-white border-b border-gray-200">
+    <div class="max-w-2xl mx-auto px-3 py-2.5 space-y-2">
+      <div class="flex items-center justify-between gap-2">
+        <button type="button" onclick="openPackagesHome()" class="text-left min-w-0">
+          <div class="text-base sm:text-lg font-extrabold text-[#b91c1c] leading-tight truncate">
+            QuickTop Lao
+          </div>
+          <div class="text-[11px] font-semibold text-gray-500 leading-tight truncate">
+            ເຕີມເນັດ • ບັດເຕີມເງິນ • ເຕີມເກມ
+          </div>
+        </button>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" onclick="openQrZoom()"
+            class="px-2.5 py-1.5 soft-box bg-red-50 border border-red-200 text-[#b91c1c] text-xs font-extrabold active:bg-red-100">
+            QR ຊຳລະ
+          </button>
+          <button type="button" onclick="openGuideContactPage()"
+            class="px-2.5 py-1.5 soft-box bg-[#b91c1c] text-white text-xs font-extrabold active:bg-red-800">
+            ວິທີເຕີມແລະຕິດຕໍ່
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar (for packages & categories) -->
+      <div class="relative">
+        <input id="search-input" type="text" oninput="handleSearch(this.value)"
+          placeholder="ຄົ້ນຫາແພັກເກດເນັດ, ບັດເຕີມເງິນ, ເກມ, ຫຼື ລາຄາ..."
+          class="w-full pl-3 pr-14 py-2 soft-box bg-[#f4f5f7] border border-gray-300 text-xs sm:text-sm text-gray-900 placeholder-gray-500 focus:outline-none focus:border-[#b91c1c] focus:bg-white" />
+        <button type="button" id="clear-search-btn" onclick="clearSearch()"
+          class="hidden absolute right-8 inset-y-0 px-1.5 text-xs font-bold text-gray-500">
+          ✕
+        </button>
+        <span class="absolute right-2.5 inset-y-0 flex items-center text-gray-500 text-sm pointer-events-none">
+          🔍
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTAINER                                                        -->
+  <!-- ===================================================================== -->
+  <main class="max-w-2xl mx-auto px-3 pt-3 space-y-4">
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- SECTION A: PACKAGES HOME (ໜ້າແພັກເກດຫຼັກ - ແຍກຈາກ "ວິທີເຕີມແລະຕິດຕໍ່") -->
+    <!-- ------------------------------------------------------------------- -->
+    <div id="section-packages-home" class="space-y-4">
+
+      <!-- Store Banner -->
+      <div class="soft-box bg-gradient-to-r from-[#991b1b] via-[#b91c1c] to-[#dc2626] text-white p-3.5 space-y-2">
+        <div class="flex items-center justify-between gap-2 text-xs font-bold bg-white/15 soft-box px-3 py-1.5">
+          <span>🎮 ID / Server / Username</span>
+          <span>•</span>
+          <span>📱 ເບີໂທ 20xxxxxxxx</span>
+        </div>
+        <h1 class="text-base sm:text-lg font-extrabold leading-snug">
+          QuickTop Lao - ບໍລິການ 24 ຊົ່ວໂມງ
+        </h1>
+        <p class="text-xs text-red-100 leading-relaxed">
+          ເລືອກໝວດແພັກເກດດ້ານລຸ່ມ ກົດສັ່ງຊື້ແລ້ວລະບົບຄັດລອກຂໍ້ຄວາມ ແລະ ເປີດຫາຮ້ານອັດຕະໂນມັດ
+        </p>
+      </div>
+
+      <!-- Search Results -->
+      <div id="search-results-box" class="hidden soft-box bg-white border border-gray-200 p-3 space-y-3">
+        <div class="flex items-center justify-between border-b border-gray-100 pb-2">
+          <h2 id="search-results-heading" class="text-sm font-extrabold text-[#b91c1c]">
+            ຜົນການຄົ້ນຫາ
+          </h2>
+          <button type="button" onclick="clearSearch()" class="text-xs font-bold text-gray-600 underline">
+            ປິດການຄົ້ນຫາ
+          </button>
+        </div>
+        <div id="search-results-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <!-- GROUP 1: ໝວດເຕີມເນັດ (3 ໝວດ) -->
+      <section class="soft-box bg-white border border-gray-200 p-3 space-y-3">
+        <div class="flex items-center justify-between border-l-4 border-[#b91c1c] pl-2.5">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-gray-900 leading-tight">
+              1. ໝວດເຕີມເນັດ
+            </h2>
+            <p class="text-[11px] text-gray-500">
+              ຫຼັກ 7 (Tplus) • ຫຼັກ 5 (Lao Telecom) • ຫຼັກ 9 (Unitel)
+            </p>
+          </div>
+          <span class="text-[11px] font-extrabold text-[#b91c1c] bg-red-50 border border-red-200 px-2 py-0.5 soft-box">
+            3 ໝວດ
+          </span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-2.5">
+          <button type="button" onclick="openFullCategoryPage('lak7')"
+            class="soft-box border border-gray-200 bg-white p-2 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-amber-100 text-amber-900">
+              ຫຼັກ 7
+            </span>
+            <div id="menu-visual-lak7" class="w-full h-14 soft-box overflow-hidden border border-amber-200 bg-amber-50 flex items-center justify-center"></div>
+            <div class="text-[11px] font-bold text-gray-900 leading-tight">
+              ເຕີມເນັດຫຼັກ 7
+            </div>
+            <div class="text-[10px] text-gray-500">44 ແພັກເກດ</div>
+          </button>
+
+          <button type="button" onclick="openFullCategoryPage('lak5')"
+            class="soft-box border border-gray-200 bg-white p-2 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-blue-100 text-blue-900">
+              ຫຼັກ 5
+            </span>
+            <div id="menu-visual-lak5" class="w-full h-14 soft-box overflow-hidden border border-blue-200 bg-blue-50 flex items-center justify-center"></div>
+            <div class="text-[11px] font-bold text-gray-900 leading-tight">
+              ເຕີມເນັດຫຼັກ 5
+            </div>
+            <div class="text-[10px] text-gray-500">33 ແພັກເກດ</div>
+          </button>
+
+          <button type="button" onclick="openFullCategoryPage('lak9')"
+            class="soft-box border border-gray-200 bg-white p-2 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-100 text-[#b91c1c]">
+              ຫຼັກ 9
+            </span>
+            <div id="menu-visual-lak9" class="w-full h-14 soft-box overflow-hidden border border-red-200 bg-red-50 flex items-center justify-center"></div>
+            <div class="text-[11px] font-bold text-gray-900 leading-tight">
+              ເຕີມເນັດຫຼັກ 9
+            </div>
+            <div class="text-[10px] text-gray-500">48 ແພັກເກດ</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- GROUP 2: ໝວດເຕີມເກມ ແລະ ສົ່ງຂອງຂວັນ (4 ໝວດ) -->
+      <section class="soft-box bg-white border border-gray-200 p-3 space-y-3">
+        <div class="flex items-center justify-between border-l-4 border-[#b91c1c] pl-2.5">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-gray-900 leading-tight">
+              2. ໝວດເຕີມເກມ ແລະ ສົ່ງຂອງຂວັນ
+            </h2>
+            <p class="text-[11px] text-gray-500">
+              ເກມຟີຟາຍ • ໂມບາຍ • ຕົວລະຄອນຟີຟາຍ • ໂລບ໋ອກ
+            </p>
+          </div>
+          <span class="text-[11px] font-extrabold text-[#b91c1c] bg-red-50 border border-red-200 px-2 py-0.5 soft-box">
+            4 ໝວດ
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <button type="button" onclick="openFullCategoryPage('freefire')"
+            class="soft-box border border-gray-200 bg-white p-2.5 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-600 text-white">
+              UID
+            </span>
+            <div id="menu-visual-ff" class="w-full h-14 soft-box overflow-hidden border border-red-200 bg-red-50 flex items-center justify-center"></div>
+            <div class="text-xs font-bold text-gray-900">ເກມຟີຟາຍ</div>
+            <div class="text-[10px] text-gray-500">19 ແພັກເກດ</div>
+          </button>
+
+          <button type="button" onclick="openFullCategoryPage('mlbb')"
+            class="soft-box border border-gray-200 bg-white p-2.5 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-600 text-white">
+              ID/SERVER
+            </span>
+            <div id="menu-visual-mlbb" class="w-full h-14 soft-box overflow-hidden border border-red-200 bg-red-50 flex items-center justify-center"></div>
+            <div class="text-xs font-bold text-gray-900">ໂມບາຍ</div>
+            <div class="text-[10px] text-gray-500">16 ແພັກເກດ</div>
+          </button>
+
+          <button type="button" onclick="openFullCategoryPage('ff_gift')"
+            class="soft-box border border-gray-200 bg-white p-2.5 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-50 text-[#b91c1c] border border-red-200">
+              ຂອງຂວັນ
+            </span>
+            <div id="menu-visual-ff_gift" class="w-full h-14 soft-box overflow-hidden border border-red-200 bg-red-50 flex items-center justify-center"></div>
+            <div class="text-xs font-bold text-gray-900 leading-tight">ຕົວລະຄອນຟີຟາຍ</div>
+            <div class="text-[10px] text-gray-500">119 ລາຍການ</div>
+          </button>
+
+          <button type="button" onclick="openFullCategoryPage('roblox')"
+            class="soft-box border border-gray-200 bg-white p-2.5 text-center flex flex-col items-center justify-between gap-1.5 active:border-[#b91c1c]">
+            <span class="self-end text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-50 text-[#b91c1c] border border-red-200">
+              USERNAME
+            </span>
+            <div id="menu-visual-roblox" class="w-full h-14 soft-box overflow-hidden border border-gray-200 bg-gray-100 flex items-center justify-center"></div>
+            <div class="text-xs font-bold text-gray-900">ໂລບ໋ອກ</div>
+            <div class="text-[10px] text-gray-500">10 ແພັກເກດ</div>
+          </button>
+        </div>
+      </section>
+
+      <!-- GROUP 3: ໝວດບັດເຕີມເງິນ ຫຼຸດ 10% (2 ໝວດ) -->
+      <section class="soft-box bg-white border border-gray-200 p-3 space-y-3">
+        <div class="flex items-center justify-between border-l-4 border-[#b91c1c] pl-2.5">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold text-gray-900 leading-tight">
+              3. ໝວດບັດເຕີມເງິນ - ຫຼຸດ 10%
+            </h2>
+            <p class="text-[11px] text-gray-500">
+              ບັດເຕີມເງິນຫຼັກ 9 (Unitel) ແລະ ຫຼັກ 5 (Lao Telecom)
+            </p>
+          </div>
+          <span class="text-[11px] font-extrabold text-white bg-[#b91c1c] px-2 py-0.5 soft-box">
+            ຫຼຸດ 10%
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" onclick="openFullCategoryPage('card_lak9')"
+            class="soft-box border border-gray-200 bg-white p-2.5 text-left flex flex-col justify-between gap-2 active:border-[#b91c1c]">
+            <div class="flex items-center justify-between gap-1">
+              <span class="inline-block text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-600 text-white">
+                ຫຼຸດ 10%
+              </span>
+              <span class="text-[#b91c1c] font-extrabold text-sm">›</span>
+            </div>
+            <div id="menu-visual-card_lak9" class="w-full h-16 soft-box overflow-hidden border border-red-200 bg-red-50 flex items-center justify-center"></div>
+            <div>
+              <div class="text-xs sm:text-sm font-extrabold text-gray-900 leading-snug">
+                ບັດເຕີມເງິນ ຫຼັກ 9 (Unitel)
+              </div>
+              <div class="text-[11px] text-gray-500">18 ລາຄາ (10,000₭ - 500,000₭)</div>
+            </div>
+          </button>
+
+          <button type="button" onclick="openFullCategoryPage('card_lak5')"
+            class="soft-box border border-gray-200 bg-white p-2.5 text-left flex flex-col justify-between gap-2 active:border-[#b91c1c]">
+            <div class="flex items-center justify-between gap-1">
+              <span class="inline-block text-[10px] font-extrabold px-1.5 py-0.5 soft-box bg-red-600 text-white">
+                ຫຼຸດ 10%
+              </span>
+              <span class="text-[#b91c1c] font-extrabold text-sm">›</span>
+            </div>
+            <div id="menu-visual-card_lak5" class="w-full h-16 soft-box overflow-hidden border border-red-200 bg-red-50 flex items-center justify-center"></div>
+            <div>
+              <div class="text-xs sm:text-sm font-extrabold text-gray-900 leading-snug">
+                ບັດເຕີມເງິນ ຫຼັກ 5 (Lao Telecom)
+              </div>
+              <div class="text-[11px] text-gray-500">18 ລາຄາ (10,000₭ - 500,000₭)</div>
+            </div>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- SECTION B: FULL-SCREEN CATEGORY VIEW (ໜ້າແພັກເກດເຕັມໜ້າເມື່ອເຂົ້າໝວດ) -->
+    <!-- ------------------------------------------------------------------- -->
+    <div id="section-category-view" class="hidden space-y-3">
+      <div class="flex items-center justify-between gap-2 bg-white border border-gray-200 soft-box p-2.5">
+        <button type="button" onclick="openPackagesHome()"
+          class="px-3 py-1.5 soft-box bg-[#b91c1c] text-white text-xs font-extrabold active:bg-red-800">
+          ← ກັບຄືນໜ້າແພັກເກດ
+        </button>
+        <button type="button" onclick="openGuideContactPage()"
+          class="px-3 py-1.5 soft-box bg-red-50 border border-red-200 text-[#b91c1c] text-xs font-extrabold active:bg-red-100">
+          ວິທີເຕີມແລະຕິດຕໍ່
+        </button>
+      </div>
+
+      <div class="soft-box bg-[#b91c1c] text-white p-3.5 space-y-1">
+        <div class="flex items-center justify-between gap-2">
+          <span id="fullcat-badge" class="text-[11px] font-extrabold px-2 py-0.5 soft-box bg-white text-[#b91c1c]">
+            ໝວດໝູ່
+          </span>
+          <span id="fullcat-count" class="text-xs font-bold text-red-100">
+            0 ລາຍການ
+          </span>
+        </div>
+        <h2 id="fullcat-title" class="text-base sm:text-lg font-extrabold leading-snug pt-1">
+          ຊື່ໝວດໝູ່
+        </h2>
+        <p id="fullcat-subtitle" class="text-xs text-red-100">
+          ລາຍລະອຽດໝວດໝູ່
+        </p>
+      </div>
+
+      <!-- Quick Receiver Input inside Category View -->
+      <div class="soft-box bg-white border border-gray-200 p-3 space-y-1.5">
+        <label class="block text-xs font-extrabold text-gray-900">
+          ຂໍ້ມູນຜູ້ຮັບ (ປ້ອນໄວ້ກ່ອນ ຫຼື ປ້ອນໃນໜ້າຕ່າງສັ່ງຊື້ກໍໄດ້)
+        </label>
+        <div id="fullcat-customer-input"></div>
+      </div>
+
+      <!-- Optional Sub-category Tabs (e.g., Free Fire Growth vs Normal) -->
+      <div id="fullcat-subtabs" class="hidden flex flex-wrap gap-2 bg-white border border-gray-200 soft-box p-2.5"></div>
+
+      <!-- Package Cards Grid (with image + description + price + "ເລືອກຊື້" at bottom) -->
+      <div id="fullcat-packages-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2.5"></div>
+    </div>
+
+    <!-- ------------------------------------------------------------------- -->
+    <!-- SECTION C: DEDICATED PAGE "ວິທີເຕີມແລະຕິດຕໍ່" (ແຍກອອກຈາກແພັກເກດ) -->
+    <!-- ------------------------------------------------------------------- -->
+    <div id="section-guide-contact" class="hidden space-y-3.5">
+      <div class="flex items-center justify-between gap-2 bg-white border border-gray-200 soft-box p-2.5">
+        <button type="button" onclick="openPackagesHome()"
+          class="px-3 py-1.5 soft-box bg-[#b91c1c] text-white text-xs font-extrabold active:bg-red-800">
+          ← ໄປໜ້າແພັກເກດ
+        </button>
+        <button type="button" onclick="openQrZoom()"
+          class="px-3 py-1.5 soft-box bg-red-50 border border-red-200 text-[#b91c1c] text-xs font-extrabold active:bg-red-100">
+          ຂະຫຍາຍ QR
+        </button>
+      </div>
+
+      <!-- ວິທີເຕີມ (How to Top-up / Order) -->
+      <section class="soft-box bg-white border border-gray-200 p-3.5 space-y-3">
+        <div class="border-l-4 border-[#b91c1c] pl-2.5">
+          <h2 class="text-base font-extrabold text-gray-900">
+            ວິທີເຕີມ ແລະ ວິທີສັ່ງຊື້ແພັກເກດ
+          </h2>
+          <p class="text-xs text-gray-500">
+            ອ່ານຂັ້ນຕອນງ່າຍໆ ກ່ອນໂອນເງິນ ແລະ ສົ່ງອໍເດີ
+          </p>
+        </div>
+
+        <div class="space-y-2 text-xs text-gray-800">
+          <div class="p-2.5 soft-box bg-[#f4f5f7] border border-gray-200">
+            <span class="font-extrabold text-[#b91c1c]">ຂັ້ນຕອນທີ 1:</span>
+            ເລືອກໝວດແພັກເກດແລ້ວກົດ <strong>"ເລືອກຊື້"</strong> ໃນບັດແພັກເກດທີ່ຕ້ອງການ (ສາມາດເບິ່ງຮູບ ແລະ ລາຍລະອຽດແພັກເກດໄດ້ຊັດເຈນ).
+          </div>
+          <div class="p-2.5 soft-box bg-[#f4f5f7] border border-gray-200">
+            <span class="font-extrabold text-[#b91c1c]">ຂັ້ນຕອນທີ 2:</span>
+            ປ້ອນຂໍ້ມູນໃຫ້ຖືກຕ້ອງ: ເບີໂທ <strong>20xxxxxxxx</strong> (ສຳລັບເນັດ/ບັດເຕີມເງິນ) ຫຼື <strong>Player ID / User ID / Server ID / ຊື່ໃນເກມ</strong> (ສຳລັບເກມ/ຂອງຂວັນ/Roblox).
+          </div>
+          <div class="p-2.5 soft-box bg-[#f4f5f7] border border-gray-200">
+            <span class="font-extrabold text-[#b91c1c]">ຂັ້ນຕອນທີ 3:</span>
+            ສະແກນ QR ໂອນເງິນຕາມຍອດ ແລ້ວກົດປຸ່ມຢືນຢັນສັ່ງອໍເດີ — ລະບົບຈະ<strong>ຄັດລອກຂໍ້ຄວາມອັດຕະໂນມັດ</strong> ແລະ <strong>ເປີດ WhatsApp ຫຼື Messenger</strong> ໃຫ້ທັນທີ ເພື່ອວາງຂໍ້ຄວາມພ້ອມແນບສະລິບ.
+          </div>
+        </div>
+
+        <!-- QR Payment Card inside Guide Page -->
+        <div class="p-3 soft-box bg-red-50/60 border border-red-200 flex items-center gap-3">
+          <div onclick="openQrZoom()" class="cursor-pointer shrink-0 p-1.5 soft-box bg-white border border-gray-300 text-center">
+            <img src="https://i.ibb.co/Ps9h8fzr/IMG-20261122-223652.jpg" alt="QR ຊຳລະເງິນ QuickTop Lao"
+              onerror="this.src='https://placehold.co/180x180/b91c1c/ffffff?text=QR'"
+              class="w-20 h-20 object-contain mx-auto" />
+            <span class="block text-[10px] font-extrabold text-[#b91c1c] mt-0.5">ກົດຂະຫຍາຍ</span>
+          </div>
+          <div class="space-y-1">
+            <div class="text-xs font-extrabold text-gray-900">ຊຳລະຜ່ານ QR Code ຮ້ານ QuickTop Lao</div>
+            <p class="text-[11px] text-gray-600 leading-relaxed">
+              ກວດສອບຍອດເງິນໃຫ້ກົງກັບແພັກເກດທີ່ເລືອກ ແລ້ວເກັບສະລິບໄວ້ສົ່ງພ້ອມຂໍ້ຄວາມທີ່ຄັດລອກໄວ້.
+            </p>
+            <button type="button" onclick="openQrZoom()"
+              class="px-2.5 py-1 soft-box bg-[#b91c1c] text-white text-[11px] font-extrabold">
+              ເບິ່ງຮູບ QR ໃຫຍ່
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ຕິດຕໍ່ຮ້ານ (Contact Store) -->
+      <section class="soft-box bg-white border border-gray-200 p-3.5 space-y-3">
+        <div class="border-l-4 border-[#b91c1c] pl-2.5">
+          <h2 class="text-base font-extrabold text-gray-900">
+            ຊ່ອງທາງຕິດຕໍ່ຮ້ານ QuickTop Lao
+          </h2>
+          <p class="text-xs text-gray-500">
+            ສົ່ງສະລິບໂອນເງິນ ແລະ ສອບຖາມຂໍ້ມູນເພີ່ມເຕີມໄດ້ໂດຍກົງ
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <a href="https://wa.me/message/C4I2RDW46C3YH1?src=qr" target="_blank" rel="noopener noreferrer"
+            class="py-3 px-4 soft-box bg-emerald-600 text-white text-xs sm:text-sm font-extrabold text-center active:bg-emerald-700">
+            💬 ຕິດຕໍ່ຜ່ານ WhatsApp
+          </a>
+          <a href="https://m.me/61591124842145?hash=bnRgW09-ZPKta3re&source=qr" target="_blank" rel="noopener noreferrer"
+            class="py-3 px-4 soft-box bg-[#b91c1c] text-white text-xs sm:text-sm font-extrabold text-center active:bg-red-800">
+            ⚡ ຕິດຕໍ່ຜ່ານ Messenger
+          </a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING CONTACT BUTTONS (WhatsApp & Messenger)                      -->
+  <!-- ===================================================================== -->
+  <div class="fixed right-2.5 bottom-16 z-30 flex flex-col gap-1.5">
+    <a href="https://wa.me/message/C4I2RDW46C3YH1?src=qr" target="_blank" rel="noopener noreferrer"
+      class="px-2.5 py-1.5 soft-box bg-emerald-600 text-white text-[11px] font-extrabold border border-white active:bg-emerald-700">
+      💬 WhatsApp
+    </a>
+    <a href="https://m.me/61591124842145?hash=bnRgW09-ZPKta3re&source=qr" target="_blank" rel="noopener noreferrer"
+      class="px-2.5 py-1.5 soft-box bg-[#b91c1c] text-white text-[11px] font-extrabold border border-white active:bg-red-800">
+      ⚡ Messenger
+    </a>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- BOTTOM NAVIGATION BAR (ແຍກ "ແພັກເກດ/ໝວດໝູ່" ກັບ "ວິທີເຕີມແລະຕິດຕໍ່")  -->
+  <!-- ===================================================================== -->
+  <nav class="fixed bottom-0 inset-x-0 z-30 bg-white border-t border-gray-200">
+    <div class="max-w-2xl mx-auto grid grid-cols-3">
+      <button type="button" id="nav-home" onclick="openPackagesHome()"
+        class="py-2.5 text-center text-xs font-extrabold text-[#b91c1c] border-t-2 border-[#b91c1c]">
+        ໜ້າແພັກເກດ
+      </button>
+      <button type="button" id="nav-cats" onclick="openFullCategoryPage('lak7')"
+        class="py-2.5 text-center text-xs font-semibold text-gray-700 border-t-2 border-transparent">
+        ໝວດໝູ່
+      </button>
+      <button type="button" id="nav-guide-contact" onclick="openGuideContactPage()"
+        class="py-2.5 text-center text-xs font-semibold text-gray-700 border-t-2 border-transparent">
+        ວິທີເຕີມແລະຕິດຕໍ່
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- ORDER MODAL (ສະແດງຮູບ+ລາຍລະອຽດແພັກເກດ, ຊ່ອງປ້ອນຂໍ້ມູນ, QR ແລະ ຢືນຢັນສັ່ງອໍເດີ) -->
+  <!-- ===================================================================== -->
+  <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-3">
+    <div class="w-full max-w-lg max-h-[90vh] overflow-y-auto soft-box bg-white border border-gray-300">
+      <!-- Modal Header -->
+      <div class="sticky top-0 z-10 flex items-center justify-between px-4 py-3 bg-[#b91c1c] text-white">
+        <div>
+          <div id="modal-cat-label" class="text-[11px] font-bold text-red-100">ໝວດໝູ່</div>
+          <h3 class="text-sm sm:text-base font-extrabold">ຢືນຢັນສັ່ງອໍເດີແພັກເກດ</h3>
+        </div>
+        <button type="button" onclick="closeOrderModal()"
+          class="px-2.5 py-1 soft-box bg-white text-[#b91c1c] font-extrabold text-xs">
+          ✕ ປິດ
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 space-y-3.5">
+        <!-- Package Preview Card with Lightweight SVG Image + Description + Price -->
+        <div class="p-3 soft-box bg-[#f4f5f7] border border-gray-200 flex items-start gap-3">
+          <div id="modal-pkg-visual" class="w-16 h-16 shrink-0 soft-box overflow-hidden border border-gray-300 bg-white"></div>
+          <div class="min-w-0 flex-1 space-y-1">
+            <div id="modal-pkg-name" class="text-xs sm:text-sm font-extrabold text-gray-900 break-words leading-snug">-</div>
+            <div id="modal-pkg-desc" class="text-[11px] text-gray-600 leading-relaxed">-</div>
+            <div id="modal-pkg-price" class="text-sm sm:text-base font-extrabold text-[#b91c1c]">-</div>
+          </div>
+        </div>
+
+        <!-- Customer Inputs -->
+        <div id="modal-customer-inputs" class="space-y-2"></div>
+
+        <!-- QR Payment Section -->
+        <div class="p-3 soft-box bg-red-50/70 border border-red-200 flex flex-col sm:flex-row items-center gap-3">
+          <div onclick="openQrZoom()" class="cursor-pointer shrink-0 p-1.5 soft-box bg-white border border-gray-300 text-center">
+            <img src="https://i.ibb.co/Ps9h8fzr/IMG-20261122-223652.jpg" alt="QR Code ຊຳລະເງິນ QuickTop Lao"
+              onerror="this.src='https://placehold.co/220x220/b91c1c/ffffff?text=QR+Payment'"
+              class="w-24 h-24 object-contain mx-auto" />
+            <span class="block text-[10px] font-extrabold text-[#b91c1c] mt-1">ກົດຂະຫຍາຍ QR</span>
+          </div>
+          <div class="space-y-1.5 text-center sm:text-left">
+            <div class="text-xs font-extrabold text-gray-900">QR ຊຳລະເງິນ</div>
+            <p class="text-[11px] text-gray-600 leading-relaxed">
+              ໂອນເງິນໃຫ້ຄົບຕາມລາຄາ ແລ້ວກົດປຸ່ມຢືນຢັນສັ່ງອໍເດີດ້ານລຸ່ມ — ລະບົບຈະຄັດລອກຂໍ້ຄວາມ ແລະ ເປີດຫາຮ້ານອັດຕະໂນມັດ.
+            </p>
+            <button type="button" onclick="openQrZoom()"
+              class="px-3 py-1.5 soft-box bg-[#b91c1c] text-white text-xs font-extrabold">
+              ຂະຫຍາຍເບິ່ງຮູບ QR ໃຫຍ່
+            </button>
+          </div>
+        </div>
+
+        <!-- Auto Summary Message -->
+        <div class="space-y-1">
+          <div class="flex items-center justify-between gap-2">
+            <label for="order-summary-textarea" class="text-xs font-extrabold text-gray-900">
+              ຂໍ້ຄວາມສະຫຼຸບອໍເດີ
+            </label>
+            <div class="flex items-center gap-2">
+              <span id="copied-badge" class="hidden text-[11px] font-extrabold text-emerald-700">
+                ✓ ຄັດລອກແລ້ວ
+              </span>
+              <button type="button" onclick="manualCopySummary()"
+                class="px-2.5 py-1 soft-box bg-gray-900 text-white text-[11px] font-extrabold active:bg-gray-700">
+                ຄັດລອກຂໍ້ຄວາມ
+              </button>
+            </div>
+          </div>
+          <textarea id="order-summary-textarea" rows="6" readonly
+            class="w-full p-2.5 soft-box bg-[#f4f5f7] border border-gray-300 text-xs text-gray-900 leading-relaxed focus:outline-none"></textarea>
+        </div>
+
+        <!-- Auto-Copy + Auto-Open Store Buttons -->
+        <div class="space-y-2 pt-0.5">
+          <button type="button" onclick="confirmAndSendOrder('whatsapp')"
+            class="w-full py-3 px-4 soft-box bg-emerald-600 text-white text-xs sm:text-sm font-extrabold active:bg-emerald-700">
+            ✓ ຢືນຢັນສັ່ງອໍເດີ &amp; ເປີດ WhatsApp (ຄັດລອກອັດຕະໂນມັດ)
+          </button>
+          <button type="button" onclick="confirmAndSendOrder('messenger')"
+            class="w-full py-3 px-4 soft-box bg-[#b91c1c] text-white text-xs sm:text-sm font-extrabold active:bg-red-800">
+            ✓ ຢືນຢັນສັ່ງອໍເດີ &amp; ເປີດ Messenger (ຄັດລອກອັດຕະໂນມັດ)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- QR ZOOM MODAL                                                         -->
+  <!-- ===================================================================== -->
+  <div id="qr-zoom-modal" onclick="closeQrZoom()" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/80 p-3">
+    <div onclick="event.stopPropagation()" class="w-full max-w-sm soft-box bg-white border border-gray-300 p-3.5 space-y-3 text-center">
+      <div class="flex items-center justify-between border-b border-gray-200 pb-2">
+        <span class="text-xs sm:text-sm font-extrabold text-gray-900">QR ຊຳລະເງິນ - QuickTop Lao</span>
+        <button type="button" onclick="closeQrZoom()" class="px-2.5 py-1 soft-box bg-[#b91c1c] text-white text-xs font-extrabold">
+          ປິດ
+        </button>
+      </div>
+      <div class="p-2 soft-box bg-white border border-gray-200">
+        <img src="https://i.ibb.co/Ps9h8fzr/IMG-20261122-223652.jpg" alt="QR Code ຂະໜາດໃຫຍ່"
+          onerror="this.src='https://placehold.co/320x320/b91c1c/ffffff?text=QR+Code'"
+          class="w-full max-h-[60vh] object-contain mx-auto" />
+      </div>
+      <button type="button" onclick="closeQrZoom()" class="w-full py-2 soft-box bg-[#b91c1c] text-white text-xs font-extrabold">
+        ປິດຮູບ QR
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST BANNER (ແຈ້ງເຕືອນແບບບໍ່ໃຊ້ alert())                              -->
+  <!-- ===================================================================== -->
+  <div id="toast-box" class="fixed top-16 inset-x-3 z-[70] pointer-events-none flex justify-center hidden">
+    <div id="toast-msg" class="px-3.5 py-2 soft-box bg-gray-900 text-white text-xs font-extrabold border border-red-400 text-center">
+      ແຈ້ງເຕືອນ
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: ຂໍ້ມູນແພັກເກດທັງໝົດ, ຮູບພາບ SVG, ຄັດລອກ ແລະ ເປີດຫາຮ້ານອັດຕະໂນມັດ -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =====================================================================
+     * ຄູ່ມືແກ້ໄຂຊື່ແພັກເກດ, ລາຄາ ຫຼື ຮູບພາບ ໃນອະນາຄົດ:
+     * - ຂໍ້ມູນທັງໝົດຢູ່ໃນ `STORE_DATA.categories`
+     * - ແຕ່ລະໝວດມີ `items: [ { name: "...", price: 9000 }, ... ]`
+     * - ປ່ຽນ `name` ເພື່ອແກ້ຊື່ແພັກເກດ ແລະ ປ່ຽນ `price` ເພື່ອແກ້ລາຄາ
+     * - ຈຸດປ່ຽນຮູບແພັກເກດໃນອະນາຄົດ: ສາມາດເພີ່ມ `image: "https://..."` ໃນແຕ່ລະລາຍການ
+     *   ຫຼື ແກ້ໄຂຟັງຊັນ `getPackageImageSvg(cat, item)` ດ້ານລຸ່ມໄດ້ເລີຍ
+     * =====================================================================
+     */
+    const STORE_DATA = {
+      shopName: "QuickTop Lao",
+      qrImageUrl: "https://i.ibb.co/Ps9h8fzr/IMG-20261122-223652.jpg",
+      whatsappUrl: "https://wa.me/message/C4I2RDW46C3YH1?src=qr",
+      messengerUrl: "https://m.me/61591124842145?hash=bnRgW09-ZPKta3re&source=qr",
+
+      categories: [
+        {
+          id: "lak7",
+          title: "ເຕີມເນັດຫຼັກ 7 (Unitel / Tplus)",
+          shortTitle: "ຫຼັກ 7",
+          subtitle: "ແພັກເກດອິນເຕີເນັດຫຼັກ 7 Unitel / Tplus ທັງໝົດ",
+          badge: "ຫຼັກ 7 • Tplus",
+          inputType: "phone",
+          items: [
+            { name: "488MB (1 ຊົ່ວໂມງ) - TP PPS PK Non-stop 112", price: 1000 },
+            { name: "1.2GB (1 ມື້) - TikTok Only", price: 2500 },
+            { name: "1.4GB (1 ມື້) - TikTok, youtube only", price: 3000 },
+            { name: "2.4GB (3 ມື້) - TP PPS PK 101", price: 4500 },
+            { name: "2GB (1 ມື້) - Tplus Normal Prepaid DL unl 5000", price: 4500 },
+            { name: "2.4GB (3 ມື້) - TP PPS PK 116", price: 4500 },
+            { name: "5GB (6 ຊົ່ວໂມງ) - Midnight Package", price: 4500 },
+            { name: "4.8GB (6 ມື້) - TP PPS PK 102", price: 9000 },
+            { name: "4.8GB (3 ມື້) - TP PPS PK 103", price: 9000 },
+            { name: "2GB (7 ມື້) - Tplus Normal Prepaid W10", price: 9000 },
+            { name: "500MB (30 ມື້) - Tplus Normal Prepaid S", price: 9000 },
+            { name: "4.8GB (6 ມື້) - TP PPS PK 117", price: 9000 },
+            { name: "10GB (5 ມື້) - TP PPS Promotion 124", price: 9000 },
+            { name: "3GB (5 ມື້) - TPLUS E-Sport 3GB", price: 9000 },
+            { name: "7.1GB (7 ມື້) - TP PPS PK 114", price: 13500 },
+            { name: "7GB (5 ມື້) - Free FB, UTue, TikTok, WA, Wchat, IG", price: 18000 },
+            { name: "5GB (4 ມື້) - Tplus Normal Prepaid unl 20000", price: 18000 },
+            { name: "7GB (7 ມື້) - Free TikTok, youtube", price: 18000 },
+            { name: "11.9GB (7 ມື້) - TP PPS PK 25", price: 22500 },
+            { name: "10GB (3 ມື້) - TP PPS CV1 30000k UL512k", price: 27000 },
+            { name: "5GB (30 ມື້) - Tplus Normal Prepaid M", price: 45000 },
+            { name: "10GB (10 ມື້) - Tplus Normal Prepaid unl 50000", price: 45000 },
+            { name: "23.8GB (30 ມື້) - TikTok Only", price: 45000 },
+            { name: "23.8GB (30 ມື້) - TP PPS PK 150", price: 45000 },
+            { name: "15GB (15 ມື້) - TPLUS E-Sport 15GB", price: 45000 },
+            { name: "20GB (15 ມື້) - Free FB, UTue, TikTok, WA, Wchat, IG", price: 50000 },
+            { name: "25GB (30 ມື້) - Free TikTok, youtube", price: 59000 },
+            { name: "35GB (30 ມື້) - Football 2026", price: 59000 },
+            { name: "35GB (30 ມື້) - TP PPS PK35-Non-stop", price: 68000 },
+            { name: "45GB (30 ມື້) - Free FB, UTue, TikTok, WA, Wchat, IG", price: 90500 },
+            { name: "30GB (30 ມື້) - PACKAGE 5G", price: 90500 },
+            { name: "30GB (30 ມື້) - Tplus Normal NET SIM Esport", price: 90500 },
+            { name: "35GB (30 ມື້) - TP PPS CV2 100000k UL512k", price: 90500 },
+            { name: "15GB (30 ມື້) - MONOMAX", price: 113000 },
+            { name: "30GB (30 ມື້) - Tplus Normal Prepaid XL unl", price: 135500 },
+            { name: "70GB (30 ມື້) - PACKAGE 5G", price: 135500 },
+            { name: "36GB (30 ມື້) - MONOMAX", price: 135500 },
+            { name: "50GB (30 ມື້) - MONOMAX", price: 154000 },
+            { name: "60GB (30 ມື້) - Tplus Normal Prepaid PM unl", price: 226000 },
+            { name: "125GB (30 ມື້) - PACKAGE 5G", price: 226000 },
+            { name: "175GB (90 ມື້) - TP PPS Easy life 140", price: 316500 },
+            { name: "250GB (30 ມື້) - PACKAGE 5G", price: 452500 },
+            { name: "300GB (180 ມື້) - TP PPS Easy life 141", price: 543000 },
+            { name: "500GB (360 ມື້) - TP PPS Easy life 142", price: 905000 }
+          ]
+        },
+        {
+          id: "lak5",
+          title: "ເຕີມເນັດຫຼັກ 5 (Lao Telecom)",
+          shortTitle: "ຫຼັກ 5",
+          subtitle: "ແພັກເກດອິນເຕີເນັດຫຼັກ 5 Lao Telecom ທັງໝົດ",
+          badge: "ຫຼັກ 5 • LTC",
+          inputType: "phone",
+          items: [
+            { name: "25 MB (1 ວັນ) - ແພັກເກັດເບີເຕີມເງິນ", price: 1000 },
+            { name: "4.7GB (6 ວັນ) - ແພັກເກັດພິເສດ", price: 9000 },
+            { name: "250 MB (30 ວັນ) - ແພັກເກັດເບີເຕີມເງິນ", price: 9000 },
+            { name: "3 GB (5 ວັນ) - ແພັກເກັດເບີເຕີມເງິນ", price: 9000 },
+            { name: "10 GB (-) - ຕໍ່ອາຍຸອັດຕະໂນມັດ", price: 9000 },
+            { name: "3 GB (5 ວັນ) - E-Sport ຄວາມໄວສູງສຸດ", price: 9000 },
+            { name: "4.5GB (3 ວັນ) - ແພັກເກັດເບີເຕີມເງິນ", price: 9000 },
+            { name: "3GB (5 ວັນ) - ບໍ່ຈຳກັດ Facebook, YouTube, TikTok", price: 18000 },
+            { name: "10 GB (10 ວັນ) - ເນັດ + ໂທພາຍໃນເຄືອຂ່າຍ 300 ກີບ/ນາທີ", price: 22500 },
+            { name: "10GB (10 ວັນ) - ບໍ່ຈຳກັດ Facebook, YouTube, TikTok", price: 31500 },
+            { name: "15 GB (30 ວັນ) - ເນັດ + ໂທພາຍໃນເຄືອຂ່າຍ 300 ກີບ/ນາທີ", price: 36000 },
+            { name: "15 GB (15 ວັນ) - E-Sport ຄວາມໄວສູງສຸດ", price: 45000 },
+            { name: "15GB (20 ວັນ) - ບໍ່ຈຳກັດ Facebook, YouTube, TikTok", price: 59000 },
+            { name: "25GB (30 ມື້) - Non-Stop", price: 59000 },
+            { name: "35 GB (30 ມື້) - ເນັດ + ໂທພາຍໃນເຄືອຂ່າຍ 300 ກີບ/ນາທີ", price: 77000 },
+            { name: "30GB (30 ວັນ) - ບໍ່ຈຳກັດ Facebook, YouTube, TikTok", price: 90500 },
+            { name: "30 GB + Free Social (30 ວັນ) - ຕໍ່ອາຍຸອັດຕະໂນມັດ", price: 90500 },
+            { name: "45 GB (30 ວັນ) - ຕໍ່ອາຍຸອັດຕະໂນມັດ", price: 90500 },
+            { name: "30 GB (30 ວັນ) - E-Sport ຄວາມໄວສູງສຸດ", price: 90500 },
+            { name: "100GB (30 ວັນ) - ແພັກເກັດພິເສດ ສຳລັບ 1,000 ຄົນທຳອິດ", price: 90500 },
+            { name: "30GB (30 ວັນ) - ພຣີມຽມ 4G/5G + ໂຣມມິງ ໂທ ແລະ ມາເລເຊຍ", price: 90500 },
+            { name: "45GB (30 ວັນ) - Non-Stop", price: 90500 },
+            { name: "70 GB (30 ວັນ) - ຕໍ່ອາຍຸອັດຕະໂນມັດ", price: 135500 },
+            { name: "70GB (30 ວັນ) - ພຣີມຽມ 4G/5G + ໂຣມມິງ ໂທ ແລະ ມາເລເຊຍ", price: 135500 },
+            { name: "70 GB (30 ວັນ) - Non-Stop", price: 135500 },
+            { name: "95 GB + Free Social (30 ວັນ) - ຕໍ່ອາຍຸອັດຕະໂນມັດ", price: 181000 },
+            { name: "95 GB (30 ວັນ) - Non-Stop", price: 181000 },
+            { name: "60 GB (30 ວັນ) - ແພັກເກັດອິນເຕີເນັດ", price: 226000 },
+            { name: "125GB (30 ວັນ) - ພຣີມຽມ 4G/5G + ໂຣມມິງ ໂທ ແລະ ມາເລເຊຍ", price: 226000 },
+            { name: "250GB (30 ວັນ) - ພຣີມຽມ 4G/5G + ໂຣມມິງ ໂທ ແລະ ມາເລເຊຍ", price: 452500 },
+            { name: "180 GB (90 ວັນ) - ແພັກເກັດອິນເຕີເນັດ", price: 678500 },
+            { name: "360 GB (180 ວັນ) - ແພັກເກັດອິນເຕີເນັດ", price: 1357000 },
+            { name: "1024GB (365 ວັນ) - ແພັກເກັດອິນເຕີເນັດ", price: 2714500 }
+          ]
+        },
+        {
+          id: "lak9",
+          title: "ເຕີມເນັດຫຼັກ 9 (Unitel)",
+          shortTitle: "ຫຼັກ 9",
+          subtitle: "ແພັກເກດອິນເຕີເນັດຫຼັກ 9 Unitel ທັງໝົດ",
+          badge: "ຫຼັກ 9 • Unitel",
+          inputType: "phone",
+          items: [
+            { name: "1GB (3 ວັນ) - ແພັກເກັດທຳມະດາ", price: 2500 },
+            { name: "1GB (1 ວັນ) - Bundle data & game MLBB", price: 4500 },
+            { name: "4.5GB (3 ວັນ) - ແພັກເກັດທຳມະດາ", price: 9000 },
+            { name: "3GB (7 ວັນ) - ແພັກເກັດທຳມະດາ", price: 9000 },
+            { name: "2.5GB (7 ວັນ) - Bundle data & game MLBB", price: 9000 },
+            { name: "5GB (7 ວັນ) - Bundle data & game MLBB (15,000ກີບ)", price: 13500 },
+            { name: "8GB (10 ວັນ) - ແພັກເກັດທຳມະດາ", price: 22500 },
+            { name: "5GB (7 ວັນ) - Bundle data & game MLBB (25,000ກີບ)", price: 22500 },
+            { name: "7GB (7 ວັນ) - ແພັກເກັດທຳມະດາ (+ Unlimited...)", price: 22500 },
+            { name: "10GB (10 ວັນ) - ແພັກເກັດທຳມະດາ (CN35)", price: 32000 },
+            { name: "15GB (15 ວັນ) - ແພັກເກັດທຳມະດາ", price: 36500 },
+            { name: "10GB (30 ວັນ) - Bundle data & Office 365", price: 41000 },
+            { name: "15GB (30 ວັນ) - ແພັກເກັດທຳມະດາ", price: 45500 },
+            { name: "15GB (30 ວັນ) - Esport", price: 50000 },
+            { name: "20GB (30 ວັນ) - ແພັກເກັດທຳມະດາ", price: 54500 },
+            { name: "30GB (30 ວັນ) - ແພັກເກັດທຳມະດາ (ລາຄາ 75,000ກີບ)", price: 68000 },
+            { name: "30GB (30 ວັນ) - Esport", price: 72500 },
+            { name: "30GB (30 ວັນ) - ແພັກເກັດທຳມະດາ (ລາຄາ 95,000ກີບ)", price: 86000 },
+            { name: "40GB (30 ວັນ) - ແພັກເກັດທຳມະດາ", price: 86000 },
+            { name: "40GB (30 ວັນ) - Esport", price: 90500 },
+            { name: "55GB (30 ວັນ) - ແພັກເກັດທຳມະດາ", price: 109000 },
+            { name: "45GB (30 ວັນ) - Bundle data & game MLBB", price: 109000 },
+            { name: "55GB (30 ມື້) - Esport", price: 113500 },
+            { name: "45GB (90 ວັນ) - ແພັກເກັດທຳມະດາ", price: 122500 },
+            { name: "60GB (30 ວັນ) - ແພັກເກັດທຳມະດາ (ຟຣີໂທ 150ນາທີ)", price: 136000 },
+            { name: "70GB (30 ວັນ) - ແພັກເກັດທຳມະດາ", price: 136000 },
+            { name: "60GB (30 ວັນ) - Bundle data & Office 365", price: 136000 },
+            { name: "60GB (30/90 ວັນ) - ແພັກເກັດທຳມະດາ", price: 147000 },
+            { name: "90GB (30 ວັນ) - ແພັກເກັດທຳມະດາ (ຟຣີໂທ 200ນາທີ)", price: 181500 },
+            { name: "90GB (90 ວັນ) - ແພັກເກັດທຳມະດາ", price: 183500 },
+            { name: "90GB (180 ວັນ) - ແພັກເກັດທຳມະດາ", price: 231500 },
+            { name: "120GB (90 ວັນ) - ແພັກເກັດທຳມະດາ", price: 232500 },
+            { name: "140GB (30 ວັນ) - ແພັກເກັດທຳມະດາ (ຟຣີໂທ 300ນາທີ)", price: 272000 },
+            { name: "120GB (180 ວັນ) - ແພັກເກັດທຳມະດາ", price: 277500 },
+            { name: "165GB (90 ວັນ) - ແພັກເກັດທຳມະດາ", price: 294000 },
+            { name: "180GB (180 ວັນ) - ແພັກເກັດທຳມະດາ", price: 347000 },
+            { name: "210GB (90 ວັນ) - ແພັກເກັດທຳມະດາ", price: 367500 },
+            { name: "180GB (360 ວັນ) - ແພັກເກັດທຳມະດາ", price: 435500 },
+            { name: "240GB (180 ວັນ) - ແພັກເກັດທຳມະດາ", price: 439500 },
+            { name: "120GB (30 ວັນ) - Bundle data & Office 365 (12MS45)", price: 480000 },
+            { name: "240GB (360 ວັນ) - ແພັກເກັດທຳມະດາ", price: 522500 },
+            { name: "330GB (180 ວັນ) - ແພັກເກັດທຳມະດາ", price: 555000 },
+            { name: "360GB (360 ວັນ) - ແພັກເກັດທຳມະດາ", price: 653000 },
+            { name: "420GB (180 ວັນ) - ແພັກເກັດທຳມະດາ", price: 694000 },
+            { name: "480GB (360 ວັນ) - ແພັກເກັດທຳມະດາ", price: 827500 },
+            { name: "660GB (360 ວັນ) - ແພັກເກັດທຳມະດາ", price: 1045000 },
+            { name: "840GB (360 ວັນ) - ແພັກເກັດທຳມະດາ", price: 1306500 },
+            { name: "720GB (30 ວັນ) - Bundle data & Office 365 (12MS150)", price: 1429000 }
+          ]
+        },
+        {
+          id: "freefire",
+          title: "ເກມຟີຟາຍ (Free Fire)",
+          shortTitle: "ເກມຟີຟາຍ",
+          subtitle: "ແພັກເກດເຕີບໂຕ ແລະ ແພັກເກດທຳມະດາ",
+          badge: "Free Fire",
+          inputType: "ff_id",
+          items: [
+            { name: "ແພັກເກດເຕີບໂຕ-เลเวล 6", price: 6000, subCategory: "ແພັກເກດເຕີບໂຕ" },
+            { name: "ແພັກເກດເຕີບໂຕ-เลเวล 10", price: 15000, subCategory: "ແພັກເກດເຕີບໂຕ" },
+            { name: "ແພັກເກດເຕີບໂຕ-เลเวล 15", price: 15000, subCategory: "ແພັກເກດເຕີບໂຕ" },
+            { name: "ແພັກເກດເຕີບໂຕ-เลเวล 20", price: 15000, subCategory: "ແພັກເກດເຕີບໂຕ" },
+            { name: "ແພັກເກດເຕີບໂຕ-เลเวล 25", price: 15000, subCategory: "ແພັກເກດເຕີບໂຕ" },
+            { name: "ແພັກເກດເຕີບໂຕ-เลเวล 30", price: 21000, subCategory: "ແພັກເກດເຕີບໂຕ" },
+            { name: "33 Diamonds", price: 7500, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "68 Diamonds", price: 15000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "สมาชิกเพชร รายสัปดาห์เล็ก (+200 Diamonds)", price: 25000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "172 Diamonds", price: 37500, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "สมาชิกเพชร รายสัปดาห์ (+450 Diamonds)", price: 50000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "310 Diamonds", price: 67000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "บูย่าห์พาส", price: 67000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "690 Diamonds", price: 150500, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "517 Diamonds", price: 112000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "1052 Diamonds", price: 223000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "สมาชิกเพชร รายเดือน (+2,600 Diamonds)", price: 223000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "1801 Diamonds", price: 371000, subCategory: "ແພັກເກດທຳມະດາ" },
+            { name: "3698 Diamonds", price: 740000, subCategory: "ແພັກເກດທຳມະດາ" }
+          ]
+        },
+        {
+          id: "mlbb",
+          title: "ໂມບາຍ (Mobile Legends)",
+          shortTitle: "ໂມບາຍ",
+          subtitle: "ເຕີມເພັດ Mobile Legends & Pass",
+          badge: "Mobile Legends",
+          inputType: "mlbb_id",
+          items: [
+            { name: "(เติมครั้งแรกได้ 50+50 Diaminds ) 55 Diamond", price: 22500 },
+            { name: "Weekly Elite Bundle", price: 22500 },
+            { name: "86 Diamond ( 78 + 8 Bonus )", price: 35500 },
+            { name: "Weekly Diamond Pass", price: 43500 },
+            { name: "(เติมครั้งแรกได้ 150+150 Diaminds ) 165 Diamond", price: 67000 },
+            { name: "172 Diamond ( 156 + 16 Bonus )", price: 69500 },
+            { name: "257 Diamond ( 234 + 23 Bonus )", price: 102000 },
+            { name: "(เติมครั้งแรกได้ 250+250 Diaminds ) 275 Diamond", price: 108000 },
+            { name: "Monthly Epic Bundle", price: 112000 },
+            { name: "(เติมครั้งแรกได้ 500+500 Diaminds ) 565 Diamond", price: 220500 },
+            { name: "Twilight Pass", price: 230500 },
+            { name: "706 Diamond ( 625 + 81 Bonus )", price: 274000 },
+            { name: "2195 Diamond ( 1860 + 335 Bonus )", price: 826500 },
+            { name: "3688 Diamond ( 3099 + 589 Bonus )", price: 1383000 },
+            { name: "5532 Diamond ( 4649 + 883 Bonus )", price: 2089000 },
+            { name: "9288 Diamond ( 7740 + 1548 Bonus )", price: 3466500 }
+          ]
+        },
+        {
+          id: "ff_gift",
+          title: "ຕົວລະຄອນຟີຟາຍ (ສົ່ງຂອງຂວັນ)",
+          shortTitle: "ຂອງຂວັນ FF",
+          subtitle: "ສົ່ງຂອງຂວັນຕົວລະຄອນ, ສັດລ້ຽງ, ຊຸດ ແລະ ໄອເທັມ Free Fire",
+          badge: "ສົ່ງຂອງຂວັນ FF",
+          inputType: "ff_gift",
+          items: [
+            { name: "Ford", price: 7500 },
+            { name: "Kapella", price: 7500 },
+            { name: "Leon", price: 7500 },
+            { name: "Moco", price: 7500 },
+            { name: "Notora", price: 7500 },
+            { name: "Olivia", price: 7500 },
+            { name: "Shirou", price: 7500 },
+            { name: "J.Biebs' Microchip", price: 7500 },
+            { name: "Jai's Microchip", price: 7500 },
+            { name: "Baseballer (Tights)", price: 7500 },
+            { name: "Combat Pants (Male)", price: 7500 },
+            { name: "Kitty", price: 14000 },
+            { name: "Mechanical Pup", price: 14000 },
+            { name: "A124", price: 15500 },
+            { name: "Andrew", price: 15500 },
+            { name: "Antonio", price: 15500 },
+            { name: "Clu", price: 15500 },
+            { name: "Hayato", price: 15500 },
+            { name: "Kelly", price: 15500 },
+            { name: "Maxim", price: 15500 },
+            { name: "Miguel", price: 15500 },
+            { name: "Alok", price: 18500 },
+            { name: "Alvaro", price: 18500 },
+            { name: "Arvon", price: 18500 },
+            { name: "Caroline", price: 18500 },
+            { name: "D-bee", price: 18500 },
+            { name: "Dasha", price: 18500 },
+            { name: "Dimitri", price: 18500 },
+            { name: "Falco", price: 18500 },
+            { name: "Finn", price: 18500 },
+            { name: "Flash", price: 18500 },
+            { name: "Homer", price: 18500 },
+            { name: "Iris", price: 18500 },
+            { name: "Jota", price: 18500 },
+            { name: "K", price: 18500 },
+            { name: "Kactus", price: 18500 },
+            { name: "Kenta", price: 18500 },
+            { name: "Kla", price: 18500 },
+            { name: "Laura", price: 18500 },
+            { name: "Luna", price: 18500 },
+            { name: "Luqueta", price: 18500 },
+            { name: "Maro", price: 18500 },
+            { name: "Misha", price: 18500 },
+            { name: "Nairi", price: 18500 },
+            { name: "Night Panther", price: 18500 },
+            { name: "Nikita", price: 18500 },
+            { name: "Orion", price: 18500 },
+            { name: "Otho", price: 18500 },
+            { name: "Ottero", price: 18500 },
+            { name: "Paloma", price: 18500 },
+            { name: "Rafael", price: 18500 },
+            { name: "Santino", price: 18500 },
+            { name: "Sensei Tig", price: 18500 },
+            { name: "Shani", price: 18500 },
+            { name: "Skyler", price: 18500 },
+            { name: "Steffie", price: 18500 },
+            { name: "Tatsuya", price: 18500 },
+            { name: "Thiva", price: 18500 },
+            { name: "Wolfrahh", price: 18500 },
+            { name: "Wukong", price: 18500 },
+            { name: "Xayne", price: 18500 },
+            { name: "Agent Hop", price: 18500 },
+            { name: "Beaston", price: 18500 },
+            { name: "Detective Panda", price: 18500 },
+            { name: "Dr. Beanie", price: 18500 },
+            { name: "Dreki", price: 18500 },
+            { name: "Fang", price: 18500 },
+            { name: "Hoot", price: 18500 },
+            { name: "Moony", price: 18500 },
+            { name: "Mr. Waggor", price: 18500 },
+            { name: "Robo", price: 18500 },
+            { name: "Rockie", price: 18500 },
+            { name: "Shiba", price: 18500 },
+            { name: "Spirit Fox", price: 18500 },
+            { name: "Yeti", price: 18500 },
+            { name: "Zasil", price: 18500 },
+            { name: "Denim Shorts (Female)", price: 7500 },
+            { name: "Grey Zipper Hoodie", price: 7500 },
+            { name: "Shorts (Black)", price: 7500 },
+            { name: "Victoria", price: 7500 },
+            { name: "Caroline Bobblehead", price: 7500 },
+            { name: "Iris Bobblehead", price: 7500 },
+            { name: "Kapella Bobblehead", price: 7500 },
+            { name: "Kelly Bobblehead", price: 7500 },
+            { name: "Maxim Bobblehead", price: 7500 },
+            { name: "Orion Bobblehead", price: 7500 },
+            { name: "Blush (Facepaint)", price: 14000 },
+            { name: "Meow (Facepaint)", price: 14000 },
+            { name: "K Cap (Male)", price: 18500 },
+            { name: "LOL", price: 22000 },
+            { name: "Clubber Sunglasses", price: 27000 },
+            { name: "Commando (Top)", price: 27000 },
+            { name: "Down Pants (Male)", price: 27000 },
+            { name: "Gloo Wall - Hysteria", price: 27000 },
+            { name: "Gloo Wall - Netherworld Troops", price: 27000 },
+            { name: "Greetings", price: 27000 },
+            { name: "Ridicule", price: 27000 },
+            { name: "บัตรเปลี่ยนชื่อ", price: 32000 },
+            { name: "Midnight Mafia (Facepaint)", price: 36500 },
+            { name: "Full Leather (Shoes)", price: 44000 },
+            { name: "Husky Fluff (Shoes)", price: 44000 },
+            { name: "Investigator Scout (Bottom)", price: 44000 },
+            { name: "Investigator Scout (Head)", price: 44000 },
+            { name: "Investigator Scout (Shoes)", price: 44000 },
+            { name: "Investigator Scout (Top)", price: 44000 },
+            { name: "Midnight Mafia (Bottom)", price: 44000 },
+            { name: "Midnight Mafia (Mask)", price: 44000 },
+            { name: "Midnight Mafia (Shoes)", price: 44000 },
+            { name: "Midnight Mafia (Top)", price: 44000 },
+            { name: "Spa Holiday (Shoes)", price: 44000 },
+            { name: "Flake Blake (Shoes)", price: 52000 },
+            { name: "Vampire Malevolence (Bottom)", price: 52000 },
+            { name: "Vampire Malevolence (Facepaint)", price: 52000 },
+            { name: "Vampire Malevolence (Head)", price: 52000 },
+            { name: "Vampire Malevolence (Mask)", price: 52000 },
+            { name: "Vampire Malevolence (Shoes)", price: 52000 },
+            { name: "Vampire Malevolence (Top)", price: 52000 },
+            { name: "Gloo Wall - Burning Lily", price: 52000 },
+            { name: "Flowers of Love", price: 52000 },
+            { name: "I heart you", price: 52000 }
+          ]
+        },
+        {
+          id: "roblox",
+          title: "ໂລບ໋ອກ (Roblox)",
+          shortTitle: "ໂລບ໋ອກ",
+          subtitle: "ເຕີມ Robux ຜ່ານ Username ໂລບ໋ອກ",
+          badge: "Roblox",
+          inputType: "roblox_user",
+          items: [
+            { name: "10 Robux", price: 4000 },
+            { name: "20 Robux", price: 7000 },
+            { name: "50 Robux", price: 16000 },
+            { name: "80 Robux", price: 25000 },
+            { name: "100 Robux", price: 31500 },
+            { name: "120 Robux", price: 38000 },
+            { name: "150 Robux", price: 47500 },
+            { name: "250 Robux", price: 79000 },
+            { name: "300 Robux", price: 94500 },
+            { name: "400 Robux", price: 126500 }
+          ]
+        },
+        {
+          id: "card_lak9",
+          title: "ບັດເຕີມເງິນ ຫຼັກ 9 (Unitel) - ຫຼຸດ 10%",
+          shortTitle: "ບັດຫຼັກ 9",
+          subtitle: "ບັດເຕີມເງິນ Unitel ຫຼຸດທັນທີ 10%",
+          badge: "ຫຼຸດ 10% • Unitel",
+          inputType: "phone",
+          items: [
+            { name: "10,000₭ ຈ່າຍ 9,000₭", price: 9000 },
+            { name: "20,000₭ ຈ່າຍ 18,000₭", price: 18000 },
+            { name: "30,000₭ ຈ່າຍ 27,000₭", price: 27000 },
+            { name: "40,000₭ ຈ່າຍ 36,000₭", price: 36000 },
+            { name: "50,000₭ ຈ່າຍ 45,000₭", price: 45000 },
+            { name: "60,000₭ ຈ່າຍ 54,000₭", price: 54000 },
+            { name: "70,000₭ ຈ່າຍ 63,000₭", price: 63000 },
+            { name: "80,000₭ ຈ່າຍ 72,000₭", price: 72000 },
+            { name: "90,000₭ ຈ່າຍ 81,000₭", price: 81000 },
+            { name: "100,000₭ ຈ່າຍ 90,000₭", price: 90000 },
+            { name: "150,000₭ ຈ່າຍ 135,000₭", price: 135000 },
+            { name: "200,000₭ ຈ່າຍ 180,000₭", price: 180000 },
+            { name: "250,000₭ ຈ່າຍ 225,000₭", price: 225000 },
+            { name: "300,000₭ ຈ່າຍ 270,000₭", price: 270000 },
+            { name: "350,000₭ ຈ່າຍ 315,000₭", price: 315000 },
+            { name: "400,000₭ ຈ່າຍ 360,000₭", price: 360000 },
+            { name: "450,000₭ ຈ່າຍ 405,000₭", price: 405000 },
+            { name: "500,000₭ ຈ່າຍ 450,000₭", price: 450000 }
+          ]
+        },
+        {
+          id: "card_lak5",
+          title: "ບັດເຕີມເງິນ ຫຼັກ 5 (Lao Telecom) - ຫຼຸດ 10%",
+          shortTitle: "ບັດຫຼັກ 5",
+          subtitle: "ບັດເຕີມເງິນ Lao Telecom ຫຼຸດທັນທີ 10%",
+          badge: "ຫຼຸດ 10% • LTC",
+          inputType: "phone",
+          items: [
+            { name: "10,000₭ ຈ່າຍ 9,000₭", price: 9000 },
+            { name: "20,000₭ ຈ່າຍ 18,000₭", price: 18000 },
+            { name: "30,000₭ ຈ່າຍ 27,000₭", price: 27000 },
+            { name: "40,000₭ ຈ່າຍ 36,000₭", price: 36000 },
+            { name: "50,000₭ ຈ່າຍ 45,000₭", price: 45000 },
+            { name: "60,000₭ ຈ່າຍ 54,000₭", price: 54000 },
+            { name: "70,000₭ ຈ່າຍ 63,000₭", price: 63000 },
+            { name: "80,000₭ ຈ່າຍ 72,000₭", price: 72000 },
+            { name: "90,000₭ ຈ່າຍ 81,000₭", price: 81000 },
+            { name: "100,000₭ ຈ່າຍ 90,000₭", price: 90000 },
+            { name: "150,000₭ ຈ່າຍ 135,000₭", price: 135000 },
+            { name: "200,000₭ ຈ່າຍ 180,000₭", price: 180000 },
+            { name: "250,000₭ ຈ່າຍ 225,000₭", price: 225000 },
+            { name: "300,000₭ ຈ່າຍ 270,000₭", price: 270000 },
+            { name: "350,000₭ ຈ່າຍ 315,000₭", price: 315000 },
+            { name: "400,000₭ ຈ່າຍ 360,000₭", price: 360000 },
+            { name: "450,000₭ ຈ່າຍ 405,000₭", price: 405000 },
+            { name: "500,000₭ ຈ່າຍ 450,000₭", price: 450000 }
+          ]
+        }
+      ]
+    };
+
+    // =====================================================================
+    // LIGHTWEIGHT SVG PACKAGE VISUALS & DESCRIPTION GENERATOR
+    // ຈຸດປ່ຽນຮູບແພັກເກດໃນອະນາຄົດ: ປ່ຽນ SVG ໃນ getPackageImageSvg() ຫຼື ໃສ່ item.image
+    // =====================================================================
+    /**
+     * ລິ້ງຮູບເມນູຈາກຜູ້ໃຊ້ (`MENU_IMAGE_LINKS`):
+     * ໝາຍເຫດສຳຄັນ: ລິ້ງຮູບແບບ `https://photos.app.goo.gl/...` ເປັນລິ້ງອັລບັມ/ໜ້າເວັບ
+     * Google Photos ເຊິ່ງບາງບຣາວເຊີ ຫຼື ມືຖື (ລວມທັງ Vivo Y05) ອາດບໍ່ໂຫຼດເປັນຮູບໂດຍກົງ
+     * ຜ່ານແທັກ <img>. ຫາກຕ້ອງການໃຫ້ຮູບຈາກ Google Photos ສະແດງໂດຍກົງແນ່ນອນ,
+     * ໃຫ້ປ່ຽນເປັນ direct image URL (`https://...` ທີ່ລົງທ້າຍດ້ວຍ `.jpg`, `.png` ຫຼື `.webp`)
+     * ທີ່ໄດ້ຈາກການຄັດລອກທີ່ຢູ່ຮູບພາບ (Copy image address) ຫຼື ໂຮດຮູບໂດຍກົງ.
+     * ລະບົບຈະພະຍາຍາມໂຫຼດຮູບຈາກລິ້ງເຫຼົ່ານີ້ກ່ອນ ແລະ ຫາກໂຫຼດບໍ່ສຳເລັດ ຫຼື ບໍ່ແມ່ນ direct image
+     * ຈະສະແດງຮູບ SVG ທີ່ເບົາບາງອັດຕະໂນມັດ ໂດຍບໍ່ເຮັດໃຫ້ໜ້າເວັບຄ້າງເທິງ Vivo Y05.
+     */
+    const MENU_IMAGE_LINKS = {
+      lak9: "https://photos.app.goo.gl/7wn6xaBGmiceMWzC7",
+      lak5: "https://photos.app.goo.gl/fUWyEayD8Vzvv9Te6",
+      lak7: "https://photos.app.goo.gl/diR8kY41zCmi4xUr7",
+      ff: "https://photos.app.goo.gl/Cheb2ncuir6ChmpFA",
+      mlbb: "https://photos.app.goo.gl/8Zwdc5uLT8LZZU5g8",
+      ff_gift: "https://photos.app.goo.gl/FmFQb2R7DsowD64G7",
+      roblox: "",
+      card_lak9: "",
+      card_lak5: ""
+    };
+
+    function isDirectImageUrl(url) {
+      if (!url || typeof url !== "string") return false;
+      const clean = url.trim().toLowerCase();
+      return /^https?:\/\/.+(\.(jpg|jpeg|png|webp|gif|avif))(\?.*)?$/.test(clean);
+    }
+
+    // ຮູບໜ້າປົກເມນູແບບ SVG ທີ່ລະອຽດ ສົມຈິງ ແລະ ເບົາບາງສຳລັບ Vivo Y05 (ບໍ່ໃຊ້ filter ໜັກ)
+    function getMenuFallbackSvg(menuKey) {
+      if (menuKey === "lak7") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgLak7" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#facc15"/>
+                <stop offset="55%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#ea580c"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#bgLak7)"/>
+            <circle cx="102" cy="14" r="24" fill="#ffffff" fill-opacity="0.16"/>
+            <circle cx="18" cy="66" r="22" fill="#ffffff" fill-opacity="0.14"/>
+            <polygon points="22,22 22,54 47,38" fill="#111827"/>
+            <polygon points="25,26 25,50 42,38" fill="#fef08a"/>
+            <path d="M55 24 A16 16 0 0 1 71 40" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M55 18 A22 22 0 0 1 77 40" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.7"/>
+            <rect x="53" y="45" width="54" height="19" rx="4" fill="#111827"/>
+            <text x="80" y="57.5" text-anchor="middle" fill="#fde047" font-size="9.5" font-weight="800">ຫຼັກ 7 • 5G</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "lak5") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgLak5" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1d4ed8"/>
+                <stop offset="60%" stop-color="#2563eb"/>
+                <stop offset="100%" stop-color="#dc2626"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#bgLak5)"/>
+            <polygon points="0,76 48,22 86,76" fill="#ffffff" fill-opacity="0.10"/>
+            <circle cx="34" cy="38" r="18" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-opacity="0.85"/>
+            <ellipse cx="34" cy="38" rx="9" ry="18" fill="none" stroke="#93c5fd" stroke-width="1.8"/>
+            <line x1="16" y1="38" x2="52" y2="38" stroke="#ffffff" stroke-width="1.8"/>
+            <path d="M62 24 C74 14, 96 16, 104 30" fill="none" stroke="#fecaca" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="57" y="45" width="52" height="19" rx="4" fill="#0f172a"/>
+            <text x="83" y="57.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="800">ຫຼັກ 5 • LTC</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "lak9") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgLak9" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f97316"/>
+                <stop offset="55%" stop-color="#dc2626"/>
+                <stop offset="100%" stop-color="#991b1b"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#bgLak9)"/>
+            <circle cx="96" cy="20" r="28" fill="#fde047" fill-opacity="0.16"/>
+            <line x1="12" y1="62" x2="108" y2="14" stroke="#fed7aa" stroke-width="1.5" stroke-opacity="0.45"/>
+            <rect x="20" y="40" width="5" height="14" rx="1.5" fill="#ffffff"/>
+            <rect x="28" y="33" width="5" height="21" rx="1.5" fill="#ffffff"/>
+            <rect x="36" y="25" width="5" height="29" rx="1.5" fill="#fde047"/>
+            <rect x="44" y="18" width="5" height="36" rx="1.5" fill="#fde047"/>
+            <rect x="56" y="44" width="54" height="20" rx="4" fill="#ffffff"/>
+            <text x="83" y="57" text-anchor="middle" fill="#b91c1c" font-size="9.5" font-weight="800">ຫຼັກ 9 • NET</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "ff") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ffArenaCoverBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1c0607"/>
+                <stop offset="45%" stop-color="#991b1b"/>
+                <stop offset="80%" stop-color="#dc2626"/>
+                <stop offset="100%" stop-color="#f97316"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#ffArenaCoverBg)"/>
+            <polygon points="0,76 38,14 78,76" fill="#fb923c" fill-opacity="0.16"/>
+            <polygon points="46,76 84,10 120,76" fill="#fef08a" fill-opacity="0.12"/>
+            <circle cx="16" cy="18" r="2.2" fill="#fde047"/>
+            <circle cx="104" cy="16" r="2.2" fill="#ffffff" fill-opacity="0.85"/>
+
+            <!-- ເພັດສີຂາວເຫຼี่ยมຄຣິສຕອລ (ແທນຮູບ 5 ຫຼ່ຽມ) ໃນໜ້າປົກເມນູ Free Fire -->
+            <g transform="translate(60, 29)">
+              <polygon points="-13,-19 13,-19 22,-8 0,19 -22,-8" fill="#090d16" fill-opacity="0.45"/>
+              <polygon points="-13,-20.5 13,-20.5 22,-9.5 0,17.5 -22,-9.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+              <polygon points="-13,-20.5 -5,-9.5 -22,-9.5" fill="#f8fafc"/>
+              <polygon points="-13,-20.5 13,-20.5 5,-9.5 -5,-9.5" fill="#ffffff"/>
+              <polygon points="13,-20.5 22,-9.5 5,-9.5" fill="#e2e8f0"/>
+              <polygon points="-22,-9.5 -5,-9.5 0,17.5" fill="#e2e8f0"/>
+              <polygon points="-5,-9.5 5,-9.5 0,17.5" fill="#f8fafc"/>
+              <polygon points="5,-9.5 22,-9.5 0,17.5" fill="#cbd5e1"/>
+              <line x1="-22" y1="-9.5" x2="22" y2="-9.5" stroke="#94a3b8" stroke-width="0.8"/>
+              <line x1="-5" y1="-9.5" x2="0" y2="17.5" stroke="#94a3b8" stroke-width="0.75"/>
+              <line x1="5" y1="-9.5" x2="0" y2="17.5" stroke="#94a3b8" stroke-width="0.75"/>
+            </g>
+
+            <!-- ແຖບປ້າຍ FREE FIRE ແລະ DIAMONDS -->
+            <rect x="7" y="54" width="66" height="16" rx="3" fill="#111827" fill-opacity="0.94"/>
+            <text x="40" y="64.8" text-anchor="middle" fill="#ffffff" font-size="8.2" font-weight="800" letter-spacing="0.4">FREE FIRE</text>
+
+            <rect x="75" y="54" width="38" height="16" rx="3" fill="#ffedd5"/>
+            <text x="94" y="64.8" text-anchor="middle" fill="#9a3412" font-size="6.8" font-weight="800">DIAMONDS</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "mlbb") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ml5v5CoverBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#090d24"/>
+                <stop offset="45%" stop-color="#1e3a8a"/>
+                <stop offset="78%" stop-color="#2563eb"/>
+                <stop offset="100%" stop-color="#6d28d9"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#ml5v5CoverBg)"/>
+            <ellipse cx="60" cy="30" rx="38" ry="14" fill="none" stroke="#93c5fd" stroke-width="1.2" stroke-opacity="0.38"/>
+            <circle cx="18" cy="20" r="2.1" fill="#bae6fd"/>
+            <circle cx="102" cy="18" r="2.1" fill="#ddd6fe"/>
+
+            <!-- ເພັດສີຂາວເຫຼี่ยมຄຣິສຕອລ (ແທນຮູບ 5 ຫຼ່ຽມ) ໃນໜ້າປົກເມນູ Mobile Legends -->
+            <g transform="translate(60, 29)">
+              <polygon points="-13,-19 13,-19 22,-8 0,19 -22,-8" fill="#070a1c" fill-opacity="0.48"/>
+              <polygon points="-13,-20.5 13,-20.5 22,-9.5 0,17.5 -22,-9.5" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+              <polygon points="-13,-20.5 -5,-9.5 -22,-9.5" fill="#f8fafc"/>
+              <polygon points="-13,-20.5 13,-20.5 5,-9.5 -5,-9.5" fill="#ffffff"/>
+              <polygon points="13,-20.5 22,-9.5 5,-9.5" fill="#e2e8f0"/>
+              <polygon points="-22,-9.5 -5,-9.5 0,17.5" fill="#e2e8f0"/>
+              <polygon points="-5,-9.5 5,-9.5 0,17.5" fill="#f8fafc"/>
+              <polygon points="5,-9.5 22,-9.5 0,17.5" fill="#cbd5e1"/>
+              <line x1="-22" y1="-9.5" x2="22" y2="-9.5" stroke="#94a3b8" stroke-width="0.8"/>
+              <line x1="-5" y1="-9.5" x2="0" y2="17.5" stroke="#94a3b8" stroke-width="0.75"/>
+              <line x1="5" y1="-9.5" x2="0" y2="17.5" stroke="#94a3b8" stroke-width="0.75"/>
+            </g>
+
+            <!-- ແຖບປ້າຍ MOBILE LEGENDS ແລະ DIAMONDS -->
+            <rect x="6" y="54" width="70" height="16" rx="3" fill="#090d16" fill-opacity="0.94"/>
+            <text x="41" y="64.8" text-anchor="middle" fill="#ffffff" font-size="6.7" font-weight="800" letter-spacing="0.2">MOBILE LEGENDS</text>
+
+            <rect x="78" y="54" width="36" height="16" rx="3" fill="#dbeafe"/>
+            <text x="96" y="64.8" text-anchor="middle" fill="#1e3a8a" font-size="6.4" font-weight="800">DIAMONDS</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "roblox") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgRBX" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e5e7eb"/>
+                <stop offset="55%" stop-color="#cbd5e1"/>
+                <stop offset="100%" stop-color="#991b1b"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#bgRBX)"/>
+            <!-- ບລັອກອຽງແບບ Roblox -->
+            <g transform="translate(43, 13) rotate(14)">
+              <rect x="0" y="0" width="32" height="32" rx="4" fill="#111827"/>
+              <rect x="10" y="10" width="12" height="12" rx="1.5" fill="#e5e7eb"/>
+            </g>
+            <rect x="31" y="51" width="58" height="17" rx="3.5" fill="#b91c1c"/>
+            <text x="60" y="62.5" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800">ROBUX</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "card_lak9") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgCard9" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#991b1b"/>
+                <stop offset="65%" stop-color="#dc2626"/>
+                <stop offset="100%" stop-color="#f59e0b"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#bgCard9)"/>
+            <rect x="14" y="14" width="66" height="44" rx="5" fill="#ffffff" fill-opacity="0.16" stroke="#fde047" stroke-width="1.5"/>
+            <rect x="21" y="23" width="14" height="10" rx="2" fill="#fde047"/>
+            <text x="47" y="31" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800">UNITEL</text>
+            <text x="47" y="48" text-anchor="middle" fill="#fef08a" font-size="8" font-weight="800">ຫຼັກ 9</text>
+            <rect x="74" y="42" width="36" height="20" rx="4" fill="#fde047"/>
+            <text x="92" y="55" text-anchor="middle" fill="#991b1b" font-size="9" font-weight="800">-10%</text>
+          </svg>
+        `;
+      }
+      if (menuKey === "card_lak5") {
+        return `
+          <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bgCard5" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#7f1d1d"/>
+                <stop offset="55%" stop-color="#b91c1c"/>
+                <stop offset="100%" stop-color="#1d4ed8"/>
+              </linearGradient>
+            </defs>
+            <rect width="120" height="76" fill="url(#bgCard5)"/>
+            <rect x="14" y="14" width="66" height="44" rx="5" fill="#ffffff" fill-opacity="0.16" stroke="#fde047" stroke-width="1.5"/>
+            <rect x="21" y="23" width="14" height="10" rx="2" fill="#fde047"/>
+            <text x="51" y="31" text-anchor="middle" fill="#ffffff" font-size="8.5" font-weight="800">LTC</text>
+            <text x="47" y="48" text-anchor="middle" fill="#fef08a" font-size="8" font-weight="800">ຫຼັກ 5</text>
+            <rect x="74" y="42" width="36" height="20" rx="4" fill="#fde047"/>
+            <text x="92" y="55" text-anchor="middle" fill="#991b1b" font-size="9" font-weight="800">-10%</text>
+          </svg>
+        `;
+      }
+      // ff_gift (ກ່ອງຂອງຂວັນພິເສດ / ໄອເທມ / ຕົວລະຄອນ ໂທນບົວ-ແດງ-ທອງ)
+      return `
+        <svg viewBox="0 0 120 76" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="bgGift" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#be185d"/>
+              <stop offset="55%" stop-color="#dc2626"/>
+              <stop offset="100%" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+          <rect width="120" height="76" fill="url(#bgGift)"/>
+          <circle cx="95" cy="20" r="18" fill="#fde047" fill-opacity="0.18"/>
+          <!-- ກ່ອງຂອງຂວັນ -->
+          <rect x="24" y="29" width="44" height="31" rx="4" fill="#ffffff"/>
+          <rect x="21" y="23" width="50" height="8" rx="3" fill="#ffe4e6"/>
+          <rect x="43" y="23" width="6" height="37" fill="#eab308"/>
+          <path d="M46 23 C39 14, 30 16, 33 23 C36 25, 43 24, 46 23 Z" fill="#fde047"/>
+          <path d="M46 23 C53 14, 62 16, 59 23 C56 25, 49 24, 46 23 Z" fill="#fde047"/>
+          <rect x="75" y="45" width="34" height="17" rx="3.5" fill="#fde047"/>
+          <text x="92" y="56.5" text-anchor="middle" fill="#991b1b" font-size="8.5" font-weight="800">GIFT</text>
+        </svg>
+      `;
+    }
+
+    function renderMenuImages() {
+      const keys = ["lak7", "lak5", "lak9", "ff", "mlbb", "ff_gift", "roblox", "card_lak9", "card_lak5"];
+      keys.forEach((key) => {
+        const container = document.getElementById(`menu-visual-${key}`);
+        if (!container) return;
+
+        const fallbackSvg = getMenuFallbackSvg(key);
+        const url = MENU_IMAGE_LINKS[key];
+
+        // ຖ້າບໍ່ແມ່ນ direct image URL (ເຊັ່ນ photos.app.goo.gl) ໃຫ້ໃຊ້ SVG fallback ທັນທີເພື່ອປ້ອງກັນການໂຫຼດຄ້າງ/ບໍ່ສຳເລັດເທິງ Vivo Y05
+        if (!isDirectImageUrl(url)) {
+          container.innerHTML = fallbackSvg;
+          return;
+        }
+
+        container.innerHTML = `
+          <img src="${esc(url)}" alt="ຮູບເມນູ ${esc(key)}" loading="lazy"
+            class="w-full h-full object-cover"
+            onerror="this.parentElement.innerHTML = decodeURIComponent('${encodeURIComponent(fallbackSvg)}')" />
+        `;
+      });
+    }
+
+    function getDiamondSvg(theme) {
+      if (theme === "mlbb") {
+        return `
+          <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="mlbbDiamondBadge" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#eff6ff"/>
+                <stop offset="55%" stop-color="#f0f9ff"/>
+                <stop offset="100%" stop-color="#f5f3ff"/>
+              </linearGradient>
+            </defs>
+            <rect width="80" height="60" fill="url(#mlbbDiamondBadge)"/>
+            <rect x="2.5" y="2.5" width="75" height="55" rx="4.5" fill="none" stroke="#bae6fd" stroke-width="1.2"/>
+            <!-- Soft pastel shadow behind white diamond -->
+            <polygon points="27,14.5 53,14.5 64,25.5 40,52.5 16,25.5" fill="#93c5fd" fill-opacity="0.32"/>
+            <!-- Crisp white crystal diamond -->
+            <polygon points="27,12 53,12 64,23 40,50 16,23" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+            <polygon points="27,12 34,23 16,23" fill="#ffffff"/>
+            <polygon points="27,12 53,12 46,23 34,23" fill="#f8fafc"/>
+            <polygon points="53,12 64,23 46,23" fill="#f1f5f9"/>
+            <polygon points="16,23 34,23 40,50" fill="#f1f5f9"/>
+            <polygon points="34,23 46,23 40,50" fill="#ffffff"/>
+            <polygon points="46,23 64,23 40,50" fill="#e2e8f0"/>
+            <line x1="16" y1="23" x2="64" y2="23" stroke="#cbd5e1" stroke-width="0.85"/>
+            <line x1="34" y1="23" x2="40" y2="50" stroke="#cbd5e1" stroke-width="0.75"/>
+            <line x1="46" y1="23" x2="40" y2="50" stroke="#cbd5e1" stroke-width="0.75"/>
+            <line x1="28" y1="15" x2="21" y2="21" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+            <line x1="56" y1="16" x2="60" y2="21" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        `;
+      }
+      if (theme === "roblox") {
+        // ຮູບແພັກເກດໂລບ໋ອກ (Roblox tilted frame + inner cutout + ROBUX badge, ບໍ່ໃຊ້ຮູບເພັດ/ສີ່ຫຼ່ຽມເຂົ້າຫຼາມຕັດ)
+        return `
+          <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="rbxPkgBadgeBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1e293b"/>
+                <stop offset="55%" stop-color="#2563eb"/>
+                <stop offset="100%" stop-color="#4f46e5"/>
+              </linearGradient>
+            </defs>
+            <rect width="80" height="60" fill="url(#rbxPkgBadgeBg)"/>
+            <rect x="3" y="3" width="74" height="54" rx="4" fill="none" stroke="#bfdbfe" stroke-width="1.2" stroke-opacity="0.7"/>
+            <g transform="translate(27, 8) rotate(14)">
+              <rect x="0" y="0" width="26" height="26" rx="3.5" fill="#0f172a" fill-opacity="0.35" transform="translate(1.5, 2)"/>
+              <rect x="0" y="0" width="26" height="26" rx="3.5" fill="#ffffff"/>
+              <rect x="8.5" y="8.5" width="9" height="9" rx="1.5" fill="#2563eb"/>
+            </g>
+            <rect x="18" y="40" width="44" height="13" rx="3" fill="#0f172a" fill-opacity="0.88"/>
+            <text x="40" y="49" text-anchor="middle" fill="#ffffff" font-size="7.5" font-weight="800" letter-spacing="0.4">ROBUX</text>
+          </svg>
+        `;
+      }
+      // freefire: soft pastel lavender-rose backdrop so white crystal diamond stands out gently
+      return `
+        <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ffDiamondBadge" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#eef2ff"/>
+              <stop offset="55%" stop-color="#f5f3ff"/>
+              <stop offset="100%" stop-color="#fdf2f8"/>
+            </linearGradient>
+          </defs>
+          <rect width="80" height="60" fill="url(#ffDiamondBadge)"/>
+          <rect x="2.5" y="2.5" width="75" height="55" rx="4.5" fill="none" stroke="#ddd6fe" stroke-width="1.2"/>
+          <!-- Soft pastel shadow behind white diamond -->
+          <polygon points="27,14.5 53,14.5 64,25.5 40,52.5 16,25.5" fill="#c4b5fd" fill-opacity="0.32"/>
+          <!-- Crisp white crystal diamond -->
+          <polygon points="27,12 53,12 64,23 40,50 16,23" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+          <polygon points="27,12 34,23 16,23" fill="#ffffff"/>
+          <polygon points="27,12 53,12 46,23 34,23" fill="#f8fafc"/>
+          <polygon points="53,12 64,23 46,23" fill="#f1f5f9"/>
+          <polygon points="16,23 34,23 40,50" fill="#f1f5f9"/>
+          <polygon points="34,23 46,23 40,50" fill="#ffffff"/>
+          <polygon points="46,23 64,23 40,50" fill="#e2e8f0"/>
+          <line x1="16" y1="23" x2="64" y2="23" stroke="#cbd5e1" stroke-width="0.85"/>
+          <line x1="34" y1="23" x2="40" y2="50" stroke="#cbd5e1" stroke-width="0.75"/>
+          <line x1="46" y1="23" x2="40" y2="50" stroke="#cbd5e1" stroke-width="0.75"/>
+          <line x1="28" y1="15" x2="21" y2="21" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+          <line x1="56" y1="16" x2="60" y2="21" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      `;
+    }
+
+    function getPackageImageSvg(cat, item) {
+      if (item && item.image) {
+        return `<img src="${esc(item.image)}" alt="${esc(item.name)}" class="w-full h-full object-cover" />`;
+      }
+
+      if (cat.id === "lak7") {
+        return `
+          <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <rect width="80" height="60" fill="#fef3c7"/>
+            <rect x="10" y="10" width="60" height="40" rx="6" fill="#f59e0b"/>
+            <text x="40" y="29" text-anchor="middle" fill="#111827" font-size="11" font-weight="800">ຫຼັກ 7</text>
+            <text x="40" y="42" text-anchor="middle" fill="#111827" font-size="8" font-weight="700">TPLUS NET</text>
+          </svg>
+        `;
+      }
+      if (cat.id === "lak5") {
+        return `
+          <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <rect width="80" height="60" fill="#dbeafe"/>
+            <rect x="10" y="10" width="60" height="40" rx="6" fill="#1d4ed8"/>
+            <text x="40" y="29" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">ຫຼັກ 5</text>
+            <text x="40" y="42" text-anchor="middle" fill="#dbeafe" font-size="8" font-weight="700">LTC NET</text>
+          </svg>
+        `;
+      }
+      if (cat.id === "lak9") {
+        return `
+          <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <rect width="80" height="60" fill="#fee2e2"/>
+            <rect x="10" y="10" width="60" height="40" rx="6" fill="#b91c1c"/>
+            <text x="40" y="29" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">ຫຼັກ 9</text>
+            <text x="40" y="42" text-anchor="middle" fill="#fecaca" font-size="8" font-weight="700">UNITEL NET</text>
+          </svg>
+        `;
+      }
+      // ແພັກເກດເຕີມເກມ (Free Fire, Mobile Legends, Roblox) ໃຊ້ຮູບເພັດ
+      if (cat.id === "freefire") {
+        return getDiamondSvg("freefire");
+      }
+      if (cat.id === "mlbb") {
+        return getDiamondSvg("mlbb");
+      }
+      if (cat.id === "roblox") {
+        return getDiamondSvg("roblox");
+      }
+      if (cat.id === "ff_gift") {
+        return getMenuFallbackSvg("ff_gift");
+      }
+      // card_lak9 or card_lak5
+      return `
+        <svg viewBox="0 0 80 60" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <rect width="80" height="60" fill="#fef2f2"/>
+          <rect x="12" y="13" width="56" height="34" rx="5" fill="#991b1b"/>
+          <rect x="19" y="22" width="12" height="9" rx="2" fill="#fde047"/>
+          <text x="48" y="30" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="800">-10%</text>
+          <text x="40" y="42" text-anchor="middle" fill="#fecaca" font-size="7" font-weight="700">ບັດເຕີມເງິນ</text>
+        </svg>
+      `;
+    }
+
+    function getPackageDescription(cat, item) {
+      if (cat.id === "lak7") {
+        return "ເຕີມເນັດເຂົ້າເບີຫຼັກ 7 (Tplus/Unitel) ປ້ອນເບີ 20xxxxxxxx";
+      }
+      if (cat.id === "lak5") {
+        return "ເຕີມເນັດເຂົ້າເບີຫຼັກ 5 (Lao Telecom) ປ້ອນເບີ 20xxxxxxxx";
+      }
+      if (cat.id === "lak9") {
+        return "ເຕີມເນັດເຂົ້າເບີຫຼັກ 9 (Unitel) ປ້ອນເບີ 20xxxxxxxx";
+      }
+      if (cat.id === "freefire") {
+        return "ເຕີມເກມ Free Fire ຜ່ານ Player ID ກວດ ID ໃຫ້ຖືກຕ້ອງ";
+      }
+      if (cat.id === "mlbb") {
+        return "ເຕີມ Mobile Legends ໃຊ້ User ID ແລະ Server ID";
+      }
+      if (cat.id === "ff_gift") {
+        return "ສົ່ງຂອງຂວັນ Free Fire ໃຊ້ Player ID ແລະ ຊື່ໃນເກມ (IGN)";
+      }
+      if (cat.id === "roblox") {
+        return "ເຕີມ Robux ຜ່ານ Username ໂລບ໋ອກ ກວດຊື່ໃຫ້ຖືກຕ້ອງ";
+      }
+      return "ບັດເຕີມເງິນຫຼຸດ 10% ໃຊ້ເບີໂທ 20xxxxxxxx";
+    }
+
+    // =====================================================================
+    // STATE
+    // =====================================================================
+    const appState = {
+      currentCategoryId: "lak7",
+      currentSubCategory: "all",
+      selectedCategory: null,
+      selectedItem: null,
+      customer: {
+        phone: "",
+        ffId: "",
+        mlbbId: "",
+        mlbbServer: "",
+        giftId: "",
+        giftIgn: "",
+        robloxUser: ""
+      },
+      toastTimeout: null
+    };
+
+    function formatPrice(val) {
+      return Number(val || 0).toLocaleString("en-US") + "₭";
+    }
+
+    function esc(text) {
+      return String(text)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById("toast-box");
+      const label = document.getElementById("toast-msg");
+      label.textContent = msg;
+      box.classList.remove("hidden");
+      if (appState.toastTimeout) clearTimeout(appState.toastTimeout);
+      appState.toastTimeout = setTimeout(() => {
+        box.classList.add("hidden");
+      }, 3000);
+    }
+
+    // =====================================================================
+    // SEPARATE SECTIONS: PACKAGES vs "ວິທີເຕີມແລະຕິດຕໍ່"
+    // =====================================================================
+    function setActiveNav(navId) {
+      const ids = ["nav-home", "nav-cats", "nav-guide-contact"];
+      ids.forEach((id) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        if (id === navId) {
+          el.className = "py-2.5 text-center text-xs font-extrabold text-[#b91c1c] border-t-2 border-[#b91c1c]";
+        } else {
+          el.className = "py-2.5 text-center text-xs font-semibold text-gray-700 border-t-2 border-transparent";
+        }
+      });
+    }
+
+    function openPackagesHome() {
+      document.getElementById("section-packages-home").classList.remove("hidden");
+      document.getElementById("section-category-view").classList.add("hidden");
+      document.getElementById("section-guide-contact").classList.add("hidden");
+      setActiveNav("nav-home");
+      window.scrollTo(0, 0);
+    }
+
+    function openGuideContactPage() {
+      document.getElementById("section-packages-home").classList.add("hidden");
+      document.getElementById("section-category-view").classList.add("hidden");
+      document.getElementById("section-guide-contact").classList.remove("hidden");
+      setActiveNav("nav-guide-contact");
+      window.scrollTo(0, 0);
+    }
+
+    function openFullCategoryPage(categoryId) {
+      const cat = STORE_DATA.categories.find((c) => c.id === categoryId);
+      if (!cat) return;
+
+      appState.currentCategoryId = cat.id;
+      appState.currentSubCategory = "all";
+
+      document.getElementById("section-packages-home").classList.add("hidden");
+      document.getElementById("section-guide-contact").classList.add("hidden");
+      document.getElementById("section-category-view").classList.remove("hidden");
+      setActiveNav("nav-cats");
+
+      document.getElementById("fullcat-badge").textContent = cat.badge;
+      document.getElementById("fullcat-count").textContent = `${cat.items.length} ລາຍການ`;
+      document.getElementById("fullcat-title").textContent = cat.title;
+      document.getElementById("fullcat-subtitle").textContent = cat.subtitle;
+
+      renderFullCategoryCustomerInput(cat.inputType);
+      renderFullCategorySubTabs(cat);
+      renderFullCategoryPackages(cat);
+
+      window.scrollTo(0, 0);
+    }
+
+    function renderFullCategoryCustomerInput(inputType) {
+      const wrap = document.getElementById("fullcat-customer-input");
+      const inpCls = "w-full px-3 py-2 soft-box bg-[#f4f5f7] border border-gray-300 text-xs sm:text-sm text-gray-900 focus:outline-none focus:border-[#b91c1c] focus:bg-white";
+
+      if (inputType === "phone") {
+        wrap.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-2 soft-box bg-red-50 border border-red-200 text-[#b91c1c] font-extrabold text-xs shrink-0">+856</span>
+            <input type="tel" inputmode="numeric" value="${esc(appState.customer.phone)}"
+              oninput="appState.customer.phone = this.value"
+              placeholder="ປ້ອນເບີໂທ 20xxxxxxxx" class="${inpCls}" />
+          </div>
+        `;
+      } else if (inputType === "ff_id") {
+        wrap.innerHTML = `
+          <input type="text" inputmode="numeric" value="${esc(appState.customer.ffId)}"
+            oninput="appState.customer.ffId = this.value"
+            placeholder="ປ້ອນ Player ID Free Fire" class="${inpCls}" />
+        `;
+      } else if (inputType === "mlbb_id") {
+        wrap.innerHTML = `
+          <div class="grid grid-cols-2 gap-2">
+            <input type="text" inputmode="numeric" value="${esc(appState.customer.mlbbId)}"
+              oninput="appState.customer.mlbbId = this.value"
+              placeholder="User ID" class="${inpCls}" />
+            <input type="text" inputmode="numeric" value="${esc(appState.customer.mlbbServer)}"
+              oninput="appState.customer.mlbbServer = this.value"
+              placeholder="Server ID" class="${inpCls}" />
+          </div>
+        `;
+      } else if (inputType === "ff_gift") {
+        wrap.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <input type="text" inputmode="numeric" value="${esc(appState.customer.giftId)}"
+              oninput="appState.customer.giftId = this.value"
+              placeholder="Player ID Free Fire" class="${inpCls}" />
+            <input type="text" value="${esc(appState.customer.giftIgn)}"
+              oninput="appState.customer.giftIgn = this.value"
+              placeholder="ຊື່ໃນເກມ (IGN)" class="${inpCls}" />
+          </div>
+        `;
+      } else if (inputType === "roblox_user") {
+        wrap.innerHTML = `
+          <input type="text" value="${esc(appState.customer.robloxUser)}"
+            oninput="appState.customer.robloxUser = this.value"
+            placeholder="ປ້ອນ Username Roblox" class="${inpCls}" />
+        `;
+      }
+    }
+
+    function renderFullCategorySubTabs(cat) {
+      const subBar = document.getElementById("fullcat-subtabs");
+      const subs = [...new Set(cat.items.map((i) => i.subCategory).filter(Boolean))];
+
+      if (subs.length <= 1) {
+        subBar.classList.add("hidden");
+        subBar.innerHTML = "";
+        return;
+      }
+
+      subBar.classList.remove("hidden");
+      let html = `
+        <button type="button" onclick="setFullCategorySub('all')"
+          class="px-3 py-1.5 soft-box text-xs font-extrabold ${
+            appState.currentSubCategory === "all"
+              ? "bg-[#b91c1c] text-white"
+              : "bg-[#f4f5f7] text-gray-800 border border-gray-300"
+          }">
+          ທັງໝົດ (${cat.items.length})
+        </button>
+      `;
+
+      subs.forEach((s) => {
+        const cnt = cat.items.filter((i) => i.subCategory === s).length;
+        const active = appState.currentSubCategory === s;
+        html += `
+          <button type="button" onclick="setFullCategorySub('${encodeURIComponent(s)}')"
+            class="px-3 py-1.5 soft-box text-xs font-extrabold ${
+              active
+                ? "bg-[#b91c1c] text-white"
+                : "bg-[#f4f5f7] text-gray-800 border border-gray-300"
+            }">
+            ${esc(s)} (${cnt})
+          </button>
+        `;
+      });
+
+      subBar.innerHTML = html;
+    }
+
+    function setFullCategorySub(encodedSub) {
+      appState.currentSubCategory = encodedSub === "all" ? "all" : decodeURIComponent(encodedSub);
+      const cat = STORE_DATA.categories.find((c) => c.id === appState.currentCategoryId);
+      if (!cat) return;
+      renderFullCategorySubTabs(cat);
+      renderFullCategoryPackages(cat);
+    }
+
+    function renderFullCategoryPackages(cat) {
+      const grid = document.getElementById("fullcat-packages-grid");
+      const items = cat.items.filter((item) => {
+        if (appState.currentSubCategory === "all") return true;
+        return item.subCategory === appState.currentSubCategory;
+      });
+
+      grid.innerHTML = items.map((item) => `
+        <div onclick="openOrderForItem('${cat.id}', '${encodeURIComponent(item.name)}', ${item.price})"
+          class="pkg-card-box cursor-pointer">
+          <div class="p-2.5 space-y-1.5">
+            <div class="w-full h-16 soft-box overflow-hidden border border-gray-200 bg-white">
+              ${getPackageImageSvg(cat, item)}
+            </div>
+            ${item.subCategory ? `<span class="inline-block text-[10px] font-bold px-1.5 py-0.5 soft-box bg-red-50 text-[#b91c1c] border border-red-200">${esc(item.subCategory)}</span>` : ""}
+            <div class="text-xs font-bold text-gray-900 leading-snug break-words">
+              ${esc(item.name)}
+            </div>
+            <div class="text-[10px] text-gray-500 leading-snug">
+              ${esc(getPackageDescription(cat, item))}
+            </div>
+            <div class="text-sm font-extrabold text-[#b91c1c] pt-0.5">
+              ${formatPrice(item.price)}
+            </div>
+          </div>
+          <div class="pkg-select-bar">
+            ເລືອກຊື້
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // =====================================================================
+    // SEARCH ACROSS ALL PACKAGES
+    // =====================================================================
+    function handleSearch(val) {
+      const q = val.trim().toLowerCase();
+      document.getElementById("clear-search-btn").classList.toggle("hidden", q.length === 0);
+
+      const box = document.getElementById("search-results-box");
+      const heading = document.getElementById("search-results-heading");
+      const grid = document.getElementById("search-results-grid");
+
+      if (!q) {
+        box.classList.add("hidden");
+        return;
+      }
+
+      document.getElementById("section-packages-home").classList.remove("hidden");
+      document.getElementById("section-category-view").classList.add("hidden");
+      document.getElementById("section-guide-contact").classList.add("hidden");
+      setActiveNav("nav-home");
+
+      const numericQ = q.replace(/[,₭ກີບ\s]/g, "");
+      const results = [];
+
+      STORE_DATA.categories.forEach((cat) => {
+        cat.items.forEach((item) => {
+          const match =
+            item.name.toLowerCase().includes(q) ||
+            cat.title.toLowerCase().includes(q) ||
+            cat.shortTitle.toLowerCase().includes(q) ||
+            (item.subCategory && item.subCategory.toLowerCase().includes(q)) ||
+            (numericQ && String(item.price).includes(numericQ));
+
+          if (match) {
+            results.push({ cat, item });
+          }
+        });
+      });
+
+      box.classList.remove("hidden");
+      heading.textContent = `ຜົນການຄົ້ນຫາ (${results.length} ລາຍການ)`;
+
+      if (results.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full p-4 text-center text-xs text-gray-500 border border-gray-200 soft-box">
+            ບໍ່ພົບລາຍການທີ່ຄົ້ນຫາ "${esc(q)}"
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = results.slice(0, 36).map(({ cat, item }) => `
+        <div onclick="openOrderForItem('${cat.id}', '${encodeURIComponent(item.name)}', ${item.price})"
+          class="pkg-card-box cursor-pointer">
+          <div class="p-2.5 space-y-1">
+            <div class="w-full h-14 soft-box overflow-hidden border border-gray-200 bg-white">
+              ${getPackageImageSvg(cat, item)}
+            </div>
+            <div class="text-[10px] font-extrabold text-gray-500">${esc(cat.shortTitle)}</div>
+            <div class="text-xs font-bold text-gray-900 leading-snug break-words">${esc(item.name)}</div>
+            <div class="text-[10px] text-gray-500 leading-snug">${esc(getPackageDescription(cat, item))}</div>
+            <div class="text-sm font-extrabold text-[#b91c1c] pt-0.5">${formatPrice(item.price)}</div>
+          </div>
+          <div class="pkg-select-bar">
+            ເລືອກຊື້
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function clearSearch() {
+      document.getElementById("search-input").value = "";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      document.getElementById("search-results-box").classList.add("hidden");
+    }
+
+    // =====================================================================
+    // ORDER MODAL, AUTO-COPY & AUTO-OPEN STORE
+    // =====================================================================
+    function openOrderForItem(categoryId, encodedName, price) {
+      const cat = STORE_DATA.categories.find((c) => c.id === categoryId);
+      if (!cat) return;
+
+      const item = {
+        name: decodeURIComponent(encodedName),
+        price: Number(price)
+      };
+
+      appState.selectedCategory = cat;
+      appState.selectedItem = item;
+
+      document.getElementById("modal-cat-label").textContent = cat.title;
+      document.getElementById("modal-pkg-visual").innerHTML = getPackageImageSvg(cat, item);
+      document.getElementById("modal-pkg-name").textContent = item.name;
+      document.getElementById("modal-pkg-desc").textContent = getPackageDescription(cat, item);
+      document.getElementById("modal-pkg-price").textContent = formatPrice(item.price);
+      document.getElementById("copied-badge").classList.add("hidden");
+
+      renderModalCustomerInputs(cat.inputType);
+      refreshSummaryText();
+
+      const modal = document.getElementById("order-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeOrderModal() {
+      const modal = document.getElementById("order-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function renderModalCustomerInputs(inputType) {
+      const wrap = document.getElementById("modal-customer-inputs");
+      const lbl = "block text-xs font-extrabold text-gray-900 mb-1";
+      const inp = "w-full px-3 py-2 soft-box bg-[#f4f5f7] border border-gray-300 text-xs sm:text-sm text-gray-900 focus:outline-none focus:border-[#b91c1c] focus:bg-white";
+
+      if (inputType === "phone") {
+        wrap.innerHTML = `
+          <div>
+            <label class="${lbl}" for="modal-phone-input">ເບີໂທ (20xxxxxxxx)</label>
+            <input id="modal-phone-input" type="tel" inputmode="numeric" value="${esc(appState.customer.phone)}"
+              oninput="appState.customer.phone = this.value; refreshSummaryText();"
+              placeholder="ປ້ອນເບີໂທ 20xxxxxxxx" class="${inp}" />
+          </div>
+        `;
+      } else if (inputType === "ff_id") {
+        wrap.innerHTML = `
+          <div>
+            <label class="${lbl}" for="modal-ff-input">Player ID (Free Fire)</label>
+            <input id="modal-ff-input" type="text" inputmode="numeric" value="${esc(appState.customer.ffId)}"
+              oninput="appState.customer.ffId = this.value; refreshSummaryText();"
+              placeholder="ປ້ອນ Player ID Free Fire" class="${inp}" />
+          </div>
+        `;
+      } else if (inputType === "mlbb_id") {
+        wrap.innerHTML = `
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="${lbl}" for="modal-mlbb-id">User ID</label>
+              <input id="modal-mlbb-id" type="text" inputmode="numeric" value="${esc(appState.customer.mlbbId)}"
+                oninput="appState.customer.mlbbId = this.value; refreshSummaryText();"
+                placeholder="User ID" class="${inp}" />
+            </div>
+            <div>
+              <label class="${lbl}" for="modal-mlbb-server">Server ID</label>
+              <input id="modal-mlbb-server" type="text" inputmode="numeric" value="${esc(appState.customer.mlbbServer)}"
+                oninput="appState.customer.mlbbServer = this.value; refreshSummaryText();"
+                placeholder="Server ID" class="${inp}" />
+            </div>
+          </div>
+        `;
+      } else if (inputType === "ff_gift") {
+        wrap.innerHTML = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <div>
+              <label class="${lbl}" for="modal-gift-id">Player ID (Free Fire)</label>
+              <input id="modal-gift-id" type="text" inputmode="numeric" value="${esc(appState.customer.giftId)}"
+                oninput="appState.customer.giftId = this.value; refreshSummaryText();"
+                placeholder="ປ້ອນ Player ID" class="${inp}" />
+            </div>
+            <div>
+              <label class="${lbl}" for="modal-gift-ign">ຊື່ໃນເກມ (IGN)</label>
+              <input id="modal-gift-ign" type="text" value="${esc(appState.customer.giftIgn)}"
+                oninput="appState.customer.giftIgn = this.value; refreshSummaryText();"
+                placeholder="ຊື່ຕົວລະຄອນໃນເກມ" class="${inp}" />
+            </div>
+          </div>
+        `;
+      } else if (inputType === "roblox_user") {
+        wrap.innerHTML = `
+          <div>
+            <label class="${lbl}" for="modal-roblox-user">Username Roblox</label>
+            <input id="modal-roblox-user" type="text" value="${esc(appState.customer.robloxUser)}"
+              oninput="appState.customer.robloxUser = this.value; refreshSummaryText();"
+              placeholder="ປ້ອນ Username Roblox" class="${inp}" />
+          </div>
+        `;
+      }
+    }
+
+    function refreshSummaryText() {
+      const ta = document.getElementById("order-summary-textarea");
+      if (!ta || !appState.selectedCategory || !appState.selectedItem) return;
+
+      const t = appState.selectedCategory.inputType;
+      let infoLine = "";
+      if (t === "phone") {
+        infoLine = `ເບີໂທ: ${appState.customer.phone.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"}`;
+      } else if (t === "ff_id") {
+        infoLine = `Player ID: ${appState.customer.ffId.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"}`;
+      } else if (t === "mlbb_id") {
+        infoLine = `User ID: ${appState.customer.mlbbId.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"} | Server ID: ${appState.customer.mlbbServer.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"}`;
+      } else if (t === "ff_gift") {
+        infoLine = `Player ID: ${appState.customer.giftId.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"} | ຊື່ໃນເກມ: ${appState.customer.giftIgn.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"}`;
+      } else if (t === "roblox_user") {
+        infoLine = `Username Roblox: ${appState.customer.robloxUser.trim() || "(ຍັງບໍ່ໄດ້ປ້ອນ)"}`;
+      }
+
+      ta.value = [
+        `ຮ້ານ: ${STORE_DATA.shopName}`,
+        `ໝວດໝູ່: ${appState.selectedCategory.title}`,
+        `ແພັກເກດ: ${appState.selectedItem.name}`,
+        `ລາຄາ: ${formatPrice(appState.selectedItem.price)}`,
+        infoLine,
+        `ກະລຸນາວາງຂໍ້ຄວາມນີ້ພ້ອມແນບສະລິບໂອນເງິນ.`
+      ].join("\n");
+    }
+
+    function performAutoCopy(text) {
+      const ta = document.getElementById("order-summary-textarea");
+      if (ta) {
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+      }
+
+      let execSuccess = false;
+      try {
+        execSuccess = document.execCommand("copy");
+      } catch (e) {
+        execSuccess = false;
+      }
+
+      if (execSuccess) {
+        document.getElementById("copied-badge").classList.remove("hidden");
+        return Promise.resolve(true);
+      }
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).then(() => {
+          document.getElementById("copied-badge").classList.remove("hidden");
+          return true;
+        }).catch(() => false);
+      }
+
+      return Promise.resolve(false);
+    }
+
+    // ປຸ່ມຄັດລອກແຍກໃຫ້ລູກຄ້າກົດຊ້ຳໄດ້ທຸກເວລາ (Separate manual copy button)
+    function manualCopySummary() {
+      refreshSummaryText();
+      const ta = document.getElementById("order-summary-textarea");
+      const text = ta ? ta.value : "";
+      performAutoCopy(text).then((ok) => {
+        if (ok) {
+          showToast("✓ ຄັດລອກຂໍ້ຄວາມສັ່ງຊື້ແລ້ວ! ສາມາດກົດວາງໄດ້ທັນທີ");
+        } else {
+          showToast("ກະລຸນາກົດຄ້າງທີ່ກ່ອງຂໍ້ຄວາມເພື່ອຄັດລອກ");
+        }
+      });
+    }
+
+    function confirmAndSendOrder(channel) {
+      refreshSummaryText();
+      const ta = document.getElementById("order-summary-textarea");
+      const text = ta ? ta.value : "";
+      const targetUrl = channel === "whatsapp" ? STORE_DATA.whatsappUrl : STORE_DATA.messengerUrl;
+      const channelName = channel === "whatsapp" ? "WhatsApp" : "Messenger";
+
+      performAutoCopy(text).finally(() => {
+        showToast(`✓ ຄັດລອກຂໍ້ຄວາມແລ້ວ! ກຳລັງເປີດ ${channelName}... ວາງຂໍ້ຄວາມພ້ອມແນບສະລິບ`);
+        setTimeout(() => {
+          window.open(targetUrl, "_blank", "noopener,noreferrer");
+        }, 200);
+      });
+    }
+
+    function openQrZoom() {
+      const m = document.getElementById("qr-zoom-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function closeQrZoom() {
+      const m = document.getElementById("qr-zoom-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    // ເລີ່ມຕົ້ນສະແດງຮູບເມນູເມື່ອໂຫຼດໜ້າເວັບ
+    renderMenuImages();
+  </script>
+</body>
+</html>
